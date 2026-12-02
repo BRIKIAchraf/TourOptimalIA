@@ -1,0 +1,4835 @@
+[
+  [
+    "Executive Overview",
+    "Vue d’ensemble",
+    "Resumen ejecutivo",
+    "Panoramica direzionale",
+    "النظرة التنفيذية"
+  ],
+  ["Overview", "Vue d’ensemble", "Resumen", "Panoramica", "نظرة عامة"],
+  ["Operations", "Opérations", "Operaciones", "Operazioni", "العمليات"],
+  [
+    "Intelligence",
+    "Intelligence décisionnelle",
+    "Inteligencia",
+    "Analisi decisionale",
+    "ذكاء القرار"
+  ],
+  ["Management", "Gestion", "Gestión", "Gestione", "الإدارة"],
+  [
+    "Decision Center",
+    "Centre de décision",
+    "Centro de decisiones",
+    "Centro decisionale",
+    "مركز القرارات"
+  ],
+  [
+    "Financial Performance",
+    "Performance financière",
+    "Rendimiento financiero",
+    "Performance finanziaria",
+    "الأداء المالي"
+  ],
+  ["Front Office", "Réception", "Recepción", "Ricevimento", "الاستقبال"],
+  [
+    "Housekeeping",
+    "Service des étages",
+    "Pisos",
+    "Servizio ai piani",
+    "التدبير الفندقي"
+  ],
+  ["Maintenance", "Maintenance", "Mantenimiento", "Manutenzione", "الصيانة"],
+  [
+    "Human Resources",
+    "Ressources humaines",
+    "Recursos humanos",
+    "Risorse umane",
+    "الموارد البشرية"
+  ],
+  [
+    "Revenue Management",
+    "Gestion des revenus",
+    "Gestión de ingresos",
+    "Gestione dei ricavi",
+    "إدارة الإيرادات"
+  ],
+  [
+    "Food & Beverage",
+    "Restauration",
+    "Alimentos y bebidas",
+    "Ristorazione",
+    "الأغذية والمشروبات"
+  ],
+  ["Procurement", "Achats", "Compras", "Acquisti", "المشتريات"],
+  [
+    "Energy Management",
+    "Gestion de l’énergie",
+    "Gestión energética",
+    "Gestione energetica",
+    "إدارة الطاقة"
+  ],
+  [
+    "Conflict Resolution",
+    "Résolution des conflits",
+    "Resolución de conflictos",
+    "Risoluzione dei conflitti",
+    "حل التعارضات"
+  ],
+  [
+    "Global Optimization",
+    "Optimisation globale",
+    "Optimización global",
+    "Ottimizzazione globale",
+    "التحسين الشامل"
+  ],
+  [
+    "Resource Graph",
+    "Graphe des ressources",
+    "Grafo de recursos",
+    "Grafo delle risorse",
+    "شبكة الموارد"
+  ],
+  [
+    "Scenario Simulator",
+    "Simulateur de scénarios",
+    "Simulador de escenarios",
+    "Simulatore di scenari",
+    "محاكي السيناريوهات"
+  ],
+  [
+    "Digital Twin",
+    "Jumeau numérique",
+    "Gemelo digital",
+    "Gemello digitale",
+    "التوأم الرقمي"
+  ],
+  [
+    "Seasonal Planning",
+    "Planification saisonnière",
+    "Planificación estacional",
+    "Pianificazione stagionale",
+    "التخطيط الموسمي"
+  ],
+  [
+    "Predictive Intelligence",
+    "Analyse prédictive",
+    "Inteligencia predictiva",
+    "Analisi predittiva",
+    "التحليل التنبؤي"
+  ],
+  [
+    "ROI & Savings",
+    "ROI et économies",
+    "ROI y ahorros",
+    "ROI e risparmi",
+    "العائد والوفورات"
+  ],
+  [
+    "Decision Approvals",
+    "Approbation des décisions",
+    "Aprobaciones",
+    "Approvazioni",
+    "الموافقات"
+  ],
+  ["Reports", "Rapports", "Informes", "Rapporti", "التقارير"],
+  [
+    "Data Integrations",
+    "Intégrations de données",
+    "Integraciones de datos",
+    "Integrazioni dati",
+    "تكاملات البيانات"
+  ],
+  [
+    "Audit Logs",
+    "Journal d’audit",
+    "Registro de auditoría",
+    "Registro di audit",
+    "سجل التدقيق"
+  ],
+  ["Settings", "Paramètres", "Configuración", "Impostazioni", "الإعدادات"],
+  ["Language", "Langue", "Idioma", "Lingua", "اللغة"],
+  [
+    "Display currency",
+    "Devise d’affichage",
+    "Moneda de visualización",
+    "Valuta di visualizzazione",
+    "عملة العرض"
+  ],
+  [
+    "Demo role",
+    "Rôle de démonstration",
+    "Rol de demostración",
+    "Ruolo demo",
+    "دور المستخدم التجريبي"
+  ],
+  [
+    "General Manager",
+    "Directeur général",
+    "Director general",
+    "Direttore generale",
+    "المدير العام"
+  ],
+  [
+    "Department Manager",
+    "Responsable de service",
+    "Responsable de departamento",
+    "Responsabile di reparto",
+    "مدير القسم"
+  ],
+  ["Analyst", "Analyste", "Analista", "Analista", "محلل"],
+  [
+    "Profile & preferences",
+    "Profil et préférences",
+    "Perfil y preferencias",
+    "Profilo e preferenze",
+    "الملف والتفضيلات"
+  ],
+  [
+    "More departments",
+    "Autres services",
+    "Más departamentos",
+    "Altri reparti",
+    "المزيد من الأقسام"
+  ],
+  [
+    "Fewer departments",
+    "Moins de services",
+    "Menos departamentos",
+    "Meno reparti",
+    "أقسام أقل"
+  ],
+  [
+    "Property group",
+    "Groupe hôtelier",
+    "Grupo hotelero",
+    "Gruppo alberghiero",
+    "المجموعة الفندقية"
+  ],
+  [
+    "Select property",
+    "Sélection de l’établissement",
+    "Seleccionar hotel",
+    "Seleziona struttura",
+    "اختيار الفندق"
+  ],
+  ["rooms", "chambres", "habitaciones", "camere", "غرف"],
+  ["France", "France", "Francia", "Francia", "فرنسا"],
+  [
+    "Demo data",
+    "Données démo",
+    "Datos de demostración",
+    "Dati demo",
+    "بيانات تجريبية"
+  ],
+  [
+    "Demo snapshot",
+    "Instantané démo",
+    "Captura de demostración",
+    "Istantanea demo",
+    "لقطة تجريبية"
+  ],
+  ["API data", "Données API", "Datos de API", "Dati API", "بيانات الواجهة"],
+  [
+    "No live systems connected",
+    "Aucun système hôtelier connecté",
+    "Sin sistemas conectados",
+    "Nessun sistema collegato",
+    "لا توجد أنظمة متصلة"
+  ],
+  [
+    "Financial performance and operational priorities across your property.",
+    "Résultats financiers et priorités opérationnelles de votre établissement.",
+    "Resultados financieros y prioridades operativas de su hotel.",
+    "Risultati finanziari e priorità operative della struttura.",
+    "الأداء المالي والأولويات التشغيلية للفندق."
+  ],
+  [
+    "Financial snapshot",
+    "Synthèse financière",
+    "Resumen financiero",
+    "Sintesi finanziaria",
+    "الملخص المالي"
+  ],
+  [
+    "Total revenue",
+    "Chiffre d’affaires",
+    "Ingresos totales",
+    "Ricavi totali",
+    "إجمالي الإيرادات"
+  ],
+  [
+    "Operating expenses",
+    "Charges d’exploitation",
+    "Gastos operativos",
+    "Costi operativi",
+    "مصاريف التشغيل"
+  ],
+  [
+    "Gross operating profit",
+    "Résultat brut d’exploitation",
+    "Beneficio operativo bruto",
+    "Margine operativo lordo",
+    "إجمالي الربح التشغيلي"
+  ],
+  [
+    "GOP margin",
+    "de marge brute",
+    "de margen operativo",
+    "di margine operativo",
+    "هامش الربح التشغيلي"
+  ],
+  [
+    "of revenue",
+    "du chiffre d’affaires",
+    "de los ingresos",
+    "dei ricavi",
+    "من الإيرادات"
+  ],
+  [
+    "vs prior month",
+    "sur le mois précédent",
+    "frente al mes anterior",
+    "sul mese precedente",
+    "مقارنة بالشهر السابق"
+  ],
+  [
+    "Occupancy rate",
+    "Taux d’occupation",
+    "Ocupación",
+    "Tasso di occupazione",
+    "نسبة الإشغال"
+  ],
+  [
+    "Verified savings",
+    "Économies vérifiées",
+    "Ahorros verificados",
+    "Risparmi verificati",
+    "الوفورات المتحققة"
+  ],
+  [
+    "Optimization potential",
+    "Potentiel d’optimisation",
+    "Potencial de optimización",
+    "Potenziale di ottimizzazione",
+    "فرص التحسين"
+  ],
+  [
+    "verified decisions",
+    "décisions vérifiées",
+    "decisiones verificadas",
+    "decisioni verificate",
+    "قرارات تم التحقق منها"
+  ],
+  [
+    "open opportunities",
+    "opportunités ouvertes",
+    "oportunidades abiertas",
+    "opportunità aperte",
+    "فرص متاحة"
+  ],
+  [
+    "Period total",
+    "Total de la période",
+    "Total del período",
+    "Totale periodo",
+    "إجمالي الفترة"
+  ],
+  ["pts", "pts", "p. p.", "p.p.", "نقطة"],
+  [
+    "Financial performance",
+    "Performance financière",
+    "Rendimiento financiero",
+    "Performance finanziaria",
+    "الأداء المالي"
+  ],
+  [
+    "Revenue and operating expense trends",
+    "Évolution des revenus et des charges",
+    "Evolución de ingresos y gastos",
+    "Andamento di ricavi e costi",
+    "اتجاه الإيرادات والمصاريف"
+  ],
+  [
+    "Actual revenue",
+    "Revenus réalisés",
+    "Ingresos reales",
+    "Ricavi effettivi",
+    "الإيرادات الفعلية"
+  ],
+  [
+    "Optimized scenario",
+    "Scénario optimisé",
+    "Escenario optimizado",
+    "Scenario ottimizzato",
+    "السيناريو المحسّن"
+  ],
+  [
+    "Historical baseline",
+    "Référence historique",
+    "Referencia histórica",
+    "Riferimento storico",
+    "المرجع التاريخي"
+  ],
+  ["Daily", "Par jour", "Diario", "Giornaliero", "يومي"],
+  ["Weekly", "Par semaine", "Semanal", "Settimanale", "أسبوعي"],
+  [
+    "Chart interval",
+    "Intervalle du graphique",
+    "Intervalo del gráfico",
+    "Intervallo grafico",
+    "فترة الرسم"
+  ],
+  [
+    "Decision inbox",
+    "Décisions à examiner",
+    "Decisiones por revisar",
+    "Decisioni da esaminare",
+    "القرارات الواردة"
+  ],
+  ["pending", "en attente", "pendientes", "in attesa", "قيد المراجعة"],
+  [
+    "High priority",
+    "Priorité élevée",
+    "Prioridad alta",
+    "Priorità alta",
+    "أولوية عالية"
+  ],
+  [
+    "Medium priority",
+    "Priorité moyenne",
+    "Prioridad media",
+    "Priorità media",
+    "أولوية متوسطة"
+  ],
+  [
+    "Room readiness shortfall",
+    "Chambres prêtes en nombre insuffisant",
+    "Déficit de habitaciones listas",
+    "Carenza di camere pronte",
+    "عجز الغرف الجاهزة"
+  ],
+  [
+    "Peak energy load",
+    "Pointe de consommation",
+    "Pico de consumo",
+    "Picco di consumo",
+    "ذروة استهلاك الطاقة"
+  ],
+  [
+    "Weekend staffing gap",
+    "Sous-effectif du week-end",
+    "Falta de personal el fin de semana",
+    "Carenza di personale nel fine settimana",
+    "عجز طاقم نهاية الأسبوع"
+  ],
+  [
+    "estimated impact",
+    "d’impact estimé",
+    "de impacto estimado",
+    "di impatto stimato",
+    "الأثر المقدّر"
+  ],
+  [
+    "Open decision center",
+    "Ouvrir le centre de décision",
+    "Abrir centro de decisiones",
+    "Apri centro decisionale",
+    "فتح مركز القرارات"
+  ],
+  [
+    "No pending decisions",
+    "Aucune décision en attente",
+    "Sin decisiones pendientes",
+    "Nessuna decisione in attesa",
+    "لا توجد قرارات معلقة"
+  ],
+  [
+    "Department performance",
+    "Performance des services",
+    "Rendimiento por departamento",
+    "Performance dei reparti",
+    "أداء الأقسام"
+  ],
+  [
+    "Operating costs and capacity in selected departments",
+    "Charges et capacité des principaux services",
+    "Costes y capacidad por departamento",
+    "Costi e capacità dei reparti selezionati",
+    "التكاليف والقدرة في الأقسام المختارة"
+  ],
+  ["Department", "Service", "Departamento", "Reparto", "القسم"],
+  [
+    "Operating cost",
+    "Coût d’exploitation",
+    "Coste operativo",
+    "Costo operativo",
+    "تكلفة التشغيل"
+  ],
+  ["Utilization", "Utilisation", "Utilización", "Utilizzo", "نسبة الاستخدام"],
+  ["Status", "Statut", "Estado", "Stato", "الحالة"],
+  ["On track", "Conforme", "En objetivo", "In linea", "ضمن الخطة"],
+  [
+    "At capacity",
+    "À pleine capacité",
+    "Al límite",
+    "A piena capacità",
+    "بكامل الطاقة"
+  ],
+  ["Watch", "À surveiller", "Vigilar", "Da monitorare", "للمتابعة"],
+  [
+    "View details",
+    "Voir le détail",
+    "Ver detalles",
+    "Vedi dettagli",
+    "عرض التفاصيل"
+  ],
+  [
+    "Operational pulse",
+    "Situation opérationnelle",
+    "Situación operativa",
+    "Situazione operativa",
+    "الوضع التشغيلي"
+  ],
+  [
+    "Capacity and upcoming risks",
+    "Capacité et risques à venir",
+    "Capacidad y próximos riesgos",
+    "Capacità e rischi imminenti",
+    "القدرة والمخاطر المقبلة"
+  ],
+  [
+    "Occupied room nights",
+    "Nuitées occupées",
+    "Noches ocupadas",
+    "Notti camera occupate",
+    "ليالي الغرف المشغولة"
+  ],
+  [
+    "GOP per available room",
+    "Résultat brut par chambre disponible",
+    "Beneficio por habitación disponible",
+    "Margine per camera disponibile",
+    "الربح لكل غرفة متاحة"
+  ],
+  [
+    "Active decision conflicts",
+    "Conflits actifs",
+    "Conflictos activos",
+    "Conflitti attivi",
+    "تعارضات نشطة"
+  ],
+  [
+    "Upcoming operational risks",
+    "Risques opérationnels à venir",
+    "Próximos riesgos operativos",
+    "Rischi operativi imminenti",
+    "المخاطر التشغيلية القادمة"
+  ],
+  [
+    "Recent optimization results",
+    "Derniers résultats d’optimisation",
+    "Resultados recientes de optimización",
+    "Risultati recenti di ottimizzazione",
+    "أحدث نتائج التحسين"
+  ],
+  [
+    "Verified outcomes from the savings ledger",
+    "Résultats vérifiés dans le registre des économies",
+    "Resultados verificados en el registro de ahorros",
+    "Risultati verificati nel registro dei risparmi",
+    "النتائج الموثقة في سجل الوفورات"
+  ],
+  [
+    "View ledger",
+    "Voir le registre",
+    "Ver registro",
+    "Apri registro",
+    "عرض السجل"
+  ],
+  [
+    "HVAC start-time adjustment",
+    "Décalage du démarrage CVC",
+    "Ajuste del arranque de climatización",
+    "Regolazione avvio climatizzazione",
+    "تعديل وقت تشغيل التكييف"
+  ],
+  [
+    "Housekeeping shift rebalance",
+    "Rééquilibrage des équipes d’étage",
+    "Reequilibrio de turnos de pisos",
+    "Riequilibrio turni ai piani",
+    "موازنة ورديات التدبير الفندقي"
+  ],
+  [
+    "Breakfast production batches",
+    "Préparation du petit-déjeuner par lots",
+    "Preparación del desayuno por lotes",
+    "Preparazione della colazione a lotti",
+    "تحضير الإفطار على دفعات"
+  ],
+  [
+    "Linen order consolidation",
+    "Regroupement des commandes de linge",
+    "Consolidación de pedidos de ropa",
+    "Consolidamento ordini biancheria",
+    "تجميع طلبات البياضات"
+  ],
+  [
+    "Open digital twin",
+    "Ouvrir le jumeau numérique",
+    "Abrir gemelo digital",
+    "Apri gemello digitale",
+    "فتح التوأم الرقمي"
+  ],
+  [
+    "Export report",
+    "Exporter le rapport",
+    "Exportar informe",
+    "Esporta rapporto",
+    "تصدير التقرير"
+  ],
+  [
+    "Reporting period",
+    "Période du rapport",
+    "Período del informe",
+    "Periodo di riferimento",
+    "فترة التقرير"
+  ],
+  [
+    "Executive summary",
+    "Synthèse de direction",
+    "Resumen ejecutivo",
+    "Sintesi direzionale",
+    "الملخص التنفيذي"
+  ],
+  [
+    "Daily financials",
+    "Comptes journaliers",
+    "Finanzas diarias",
+    "Dati finanziari giornalieri",
+    "البيانات المالية اليومية"
+  ],
+  [
+    "Savings ledger",
+    "Registre des économies",
+    "Registro de ahorros",
+    "Registro dei risparmi",
+    "سجل الوفورات"
+  ],
+  [
+    "Download CSV",
+    "Télécharger le CSV",
+    "Descargar CSV",
+    "Scarica CSV",
+    "تنزيل CSV"
+  ],
+  [
+    "Search workspace",
+    "Rechercher dans l’espace",
+    "Buscar en el espacio",
+    "Cerca nello spazio",
+    "البحث في مساحة العمل"
+  ],
+  [
+    "Search pages or decisions",
+    "Rechercher une page ou une décision",
+    "Buscar páginas o decisiones",
+    "Cerca pagine o decisioni",
+    "ابحث عن صفحة أو قرار"
+  ],
+  [
+    "Notifications",
+    "Notifications",
+    "Notificaciones",
+    "Notifiche",
+    "الإشعارات"
+  ],
+  ["New", "Nouveau", "Nuevo", "Nuovo", "جديد"],
+  ["Read", "Lu", "Leído", "Letto", "مقروء"],
+  [
+    "Mark all as read",
+    "Tout marquer comme lu",
+    "Marcar todo como leído",
+    "Segna tutto come letto",
+    "تحديد الكل كمقروء"
+  ],
+  [
+    "Workspace help",
+    "Aide de l’espace",
+    "Ayuda del espacio",
+    "Guida allo spazio",
+    "مساعدة مساحة العمل"
+  ],
+  [
+    "Demo decisions are saved on this device.",
+    "Les décisions de démonstration sont enregistrées sur cet appareil.",
+    "Las decisiones de demostración se guardan en este dispositivo.",
+    "Le decisioni dimostrative sono salvate su questo dispositivo.",
+    "تُحفظ القرارات التجريبية على هذا الجهاز."
+  ],
+  [
+    "Open navigation",
+    "Ouvrir la navigation",
+    "Abrir navegación",
+    "Apri navigazione",
+    "فتح التنقل"
+  ],
+  [
+    "Main navigation",
+    "Navigation principale",
+    "Navegación principal",
+    "Navigazione principale",
+    "التنقل الرئيسي"
+  ],
+  [
+    "Toggle sidebar",
+    "Réduire ou déployer la barre latérale",
+    "Alternar barra lateral",
+    "Comprimi o espandi barra laterale",
+    "تبديل الشريط الجانبي"
+  ],
+  [
+    "Skip to content",
+    "Aller au contenu",
+    "Saltar al contenido",
+    "Vai al contenuto",
+    "انتقل إلى المحتوى"
+  ],
+  [
+    "Switch theme",
+    "Changer de thème",
+    "Cambiar tema",
+    "Cambia tema",
+    "تغيير المظهر"
+  ],
+  ["Close", "Fermer", "Cerrar", "Chiudi", "إغلاق"],
+  ["Cancel", "Annuler", "Cancelar", "Annulla", "إلغاء"],
+  ["Retry", "Réessayer", "Reintentar", "Riprova", "إعادة المحاولة"],
+  [
+    "No matching records",
+    "Aucun résultat",
+    "Sin resultados",
+    "Nessun risultato",
+    "لا توجد نتائج مطابقة"
+  ],
+  [
+    "Search records",
+    "Rechercher dans les données",
+    "Buscar registros",
+    "Cerca registrazioni",
+    "البحث في السجلات"
+  ],
+  [
+    "Filter records",
+    "Filtrer les données",
+    "Filtrar registros",
+    "Filtra registrazioni",
+    "تصفية السجلات"
+  ],
+  [
+    "All records",
+    "Tous les enregistrements",
+    "Todos los registros",
+    "Tutte le registrazioni",
+    "جميع السجلات"
+  ],
+  ["Columns", "Colonnes", "Columnas", "Colonne", "الأعمدة"],
+  [
+    "Save view",
+    "Enregistrer la vue",
+    "Guardar vista",
+    "Salva vista",
+    "حفظ العرض"
+  ],
+  [
+    "View saved",
+    "Vue enregistrée",
+    "Vista guardada",
+    "Vista salvata",
+    "تم حفظ العرض"
+  ],
+  ["Export CSV", "Exporter en CSV", "Exportar CSV", "Esporta CSV", "تصدير CSV"],
+  ["records", "enregistrements", "registros", "registrazioni", "سجلات"],
+  ["selected", "sélectionnés", "seleccionados", "selezionati", "محددة"],
+  [
+    "Export selection",
+    "Exporter la sélection",
+    "Exportar selección",
+    "Esporta selezione",
+    "تصدير التحديد"
+  ],
+  [
+    "Clear selection",
+    "Effacer la sélection",
+    "Borrar selección",
+    "Cancella selezione",
+    "مسح التحديد"
+  ],
+  [
+    "Select page",
+    "Sélectionner la page",
+    "Seleccionar página",
+    "Seleziona pagina",
+    "تحديد الصفحة"
+  ],
+  [
+    "Select row",
+    "Sélectionner la ligne",
+    "Seleccionar fila",
+    "Seleziona riga",
+    "تحديد الصف"
+  ],
+  [
+    "Resize column",
+    "Redimensionner la colonne",
+    "Ajustar columna",
+    "Ridimensiona colonna",
+    "تغيير عرض العمود"
+  ],
+  [
+    "Previous page",
+    "Page précédente",
+    "Página anterior",
+    "Pagina precedente",
+    "الصفحة السابقة"
+  ],
+  [
+    "Next page",
+    "Page suivante",
+    "Página siguiente",
+    "Pagina successiva",
+    "الصفحة التالية"
+  ],
+  [
+    "Inspect chart with arrow keys",
+    "Explorer le graphique avec les flèches",
+    "Explorar gráfico con las flechas",
+    "Esamina grafico con le frecce",
+    "استعرض الرسم بمفاتيح الأسهم"
+  ],
+  ["Loading", "Chargement", "Cargando", "Caricamento", "جار التحميل"],
+  [
+    "Request failed. Try again.",
+    "Échec de la requête. Réessayez.",
+    "La solicitud falló. Vuelva a intentarlo.",
+    "Richiesta non riuscita. Riprova.",
+    "فشل الطلب. أعد المحاولة."
+  ],
+  ["Pending", "En attente", "Pendiente", "In attesa", "قيد الانتظار"],
+  ["Approved", "Approuvé", "Aprobado", "Approvato", "تمت الموافقة"],
+  ["Rejected", "Rejeté", "Rechazado", "Rifiutato", "مرفوض"],
+  [
+    "Changes requested",
+    "Modifications demandées",
+    "Cambios solicitados",
+    "Modifiche richieste",
+    "تعديلات مطلوبة"
+  ],
+  ["High", "Élevée", "Alta", "Alta", "مرتفع"],
+  ["Medium", "Moyenne", "Media", "Media", "متوسط"],
+  ["Low", "Faible", "Baja", "Basso", "منخفض"],
+  ["Verified", "Vérifié", "Verificado", "Verificato", "متحقق"],
+  ["Estimated", "Estimé", "Estimado", "Stimato", "مقدّر"],
+  ["Feasible", "Réalisable", "Factible", "Ammissibile", "قابل للتنفيذ"],
+  [
+    "Infeasible",
+    "Irréalisable",
+    "Inviable",
+    "Inammissibile",
+    "غير قابل للتنفيذ"
+  ],
+  ["Approve", "Approuver", "Aprobar", "Approva", "موافقة"],
+  ["Reject", "Rejeter", "Rechazar", "Rifiuta", "رفض"],
+  [
+    "Request changes",
+    "Demander des modifications",
+    "Solicitar cambios",
+    "Richiedi modifiche",
+    "طلب تعديلات"
+  ],
+  [
+    "Rerun optimization",
+    "Relancer l’optimisation",
+    "Reoptimizar",
+    "Ripeti ottimizzazione",
+    "إعادة التحسين"
+  ],
+  [
+    "Confirm decision",
+    "Confirmer la décision",
+    "Confirmar decisión",
+    "Conferma decisione",
+    "تأكيد القرار"
+  ],
+  [
+    "Decision note",
+    "Note de décision",
+    "Nota de decisión",
+    "Nota della decisione",
+    "ملاحظة القرار"
+  ],
+  [
+    "Decision recorded",
+    "Décision enregistrée",
+    "Decisión registrada",
+    "Decisione registrata",
+    "تم تسجيل القرار"
+  ],
+  ["Decision", "Décision", "Decisión", "Decisione", "القرار"],
+  [
+    "Decision owner",
+    "Responsable",
+    "Responsable",
+    "Responsabile",
+    "صاحب القرار"
+  ],
+  [
+    "Approval deadline",
+    "Échéance d’approbation",
+    "Fecha límite",
+    "Scadenza approvazione",
+    "الموعد النهائي للموافقة"
+  ],
+  [
+    "Capacity gap",
+    "Déficit de capacité",
+    "Déficit de capacidad",
+    "Divario di capacità",
+    "عجز القدرة"
+  ],
+  [
+    "Estimated impact",
+    "Impact estimé",
+    "Impacto estimado",
+    "Impatto stimato",
+    "الأثر المقدّر"
+  ],
+  [
+    "Root cause & constraints",
+    "Cause et contraintes",
+    "Causa y restricciones",
+    "Causa e vincoli",
+    "السبب والقيود"
+  ],
+  [
+    "Competing objectives",
+    "Objectifs contradictoires",
+    "Objetivos en conflicto",
+    "Obiettivi in conflitto",
+    "الأهداف المتعارضة"
+  ],
+  [
+    "Affected resources",
+    "Ressources concernées",
+    "Recursos afectados",
+    "Risorse coinvolte",
+    "الموارد المتأثرة"
+  ],
+  [
+    "Recommended resolution",
+    "Solution recommandée",
+    "Resolución recomendada",
+    "Soluzione consigliata",
+    "الحل الموصى به"
+  ],
+  [
+    "Compare resolutions",
+    "Comparer les solutions",
+    "Comparar soluciones",
+    "Confronta soluzioni",
+    "مقارنة الحلول"
+  ],
+  ["Alternative", "Solution", "Alternativa", "Alternativa", "البديل"],
+  [
+    "Additional cost",
+    "Coût additionnel",
+    "Coste adicional",
+    "Costo aggiuntivo",
+    "التكلفة الإضافية"
+  ],
+  [
+    "Expected benefit",
+    "Gain attendu",
+    "Beneficio esperado",
+    "Beneficio previsto",
+    "العائد المتوقع"
+  ],
+  ["Net impact", "Impact net", "Impacto neto", "Impatto netto", "الأثر الصافي"],
+  [
+    "Expected net impact",
+    "Impact net attendu",
+    "Impacto neto esperado",
+    "Impatto netto previsto",
+    "الأثر الصافي المتوقع"
+  ],
+  [
+    "Service impact",
+    "Impact sur le service",
+    "Impacto en el servicio",
+    "Impatto sul servizio",
+    "أثر الخدمة"
+  ],
+  ["Risk", "Risque", "Riesgo", "Rischio", "المخاطر"],
+  [
+    "Feasibility",
+    "Faisabilité",
+    "Viabilidad",
+    "Ammissibilità",
+    "قابلية التنفيذ"
+  ],
+  [
+    "Explore dependencies",
+    "Explorer les dépendances",
+    "Explorar dependencias",
+    "Esplora dipendenze",
+    "استكشاف الترابطات"
+  ],
+  [
+    "Decision timeline",
+    "Historique de décision",
+    "Cronología de decisiones",
+    "Cronologia decisionale",
+    "التسلسل الزمني للقرار"
+  ],
+  [
+    "Conflict identified",
+    "Conflit identifié",
+    "Conflicto identificado",
+    "Conflitto rilevato",
+    "تم اكتشاف التعارض"
+  ],
+  [
+    "Execution tracking",
+    "Suivi d’exécution",
+    "Seguimiento de ejecución",
+    "Monitoraggio esecuzione",
+    "متابعة التنفيذ"
+  ],
+  [
+    "No execution reported by an operational system.",
+    "Aucune exécution signalée par un système opérationnel.",
+    "Sin ejecución comunicada por un sistema operativo.",
+    "Nessuna esecuzione comunicata da un sistema operativo.",
+    "لم يُبلغ نظام تشغيلي عن أي تنفيذ."
+  ],
+  ["Comments", "Commentaires", "Comentarios", "Commenti", "التعليقات"],
+  [
+    "Add comment",
+    "Ajouter un commentaire",
+    "Añadir comentario",
+    "Aggiungi commento",
+    "إضافة تعليق"
+  ],
+  ["Comment", "Commentaire", "Comentario", "Commento", "تعليق"],
+  [
+    "Stagger room releases",
+    "Échelonner la mise à disposition des chambres",
+    "Escalonar la entrega de habitaciones",
+    "Scaglionare il rilascio delle camere",
+    "توزيع تسليم الغرف"
+  ],
+  [
+    "Add an agency team",
+    "Ajouter une équipe externe",
+    "Añadir un equipo externo",
+    "Aggiungi squadra esterna",
+    "إضافة فريق خارجي"
+  ],
+  [
+    "Keep original plan",
+    "Conserver le plan initial",
+    "Mantener plan inicial",
+    "Mantieni piano iniziale",
+    "الإبقاء على الخطة الأصلية"
+  ],
+  [
+    "Shift laundry cycles",
+    "Décaler les cycles de blanchisserie",
+    "Desplazar ciclos de lavandería",
+    "Sposta cicli lavanderia",
+    "تغيير دورات الغسيل"
+  ],
+  [
+    "Stage HVAC restart",
+    "Échelonner le redémarrage CVC",
+    "Escalonar arranque de climatización",
+    "Scagliona riavvio climatizzazione",
+    "توزيع إعادة تشغيل التكييف"
+  ],
+  [
+    "Exchange qualified shifts",
+    "Permuter les équipes qualifiées",
+    "Intercambiar turnos cualificados",
+    "Scambia turni qualificati",
+    "تبادل الورديات المؤهلة"
+  ],
+  [
+    "Book agency cover",
+    "Réserver du personnel externe",
+    "Reservar personal externo",
+    "Prenota personale esterno",
+    "حجز تغطية خارجية"
+  ],
+  [
+    "Staged check-in",
+    "Arrivées échelonnées",
+    "Llegadas escalonadas",
+    "Arrivi scaglionati",
+    "وصول متدرج"
+  ],
+  [
+    "On-time check-in",
+    "Arrivées à l’heure prévue",
+    "Llegadas puntuales",
+    "Arrivi puntuali",
+    "وصول في الموعد"
+  ],
+  [
+    "Guests may wait",
+    "Attente possible des clients",
+    "Posible espera de huéspedes",
+    "Possibile attesa degli ospiti",
+    "احتمال انتظار الضيوف"
+  ],
+  [
+    "Service maintained",
+    "Service maintenu",
+    "Servicio mantenido",
+    "Servizio mantenuto",
+    "الحفاظ على الخدمة"
+  ],
+  [
+    "Slower cooling",
+    "Refroidissement plus lent",
+    "Enfriamiento más lento",
+    "Raffreddamento più lento",
+    "تبريد أبطأ"
+  ],
+  [
+    "Shorter queues",
+    "Files d’attente réduites",
+    "Colas más cortas",
+    "Code ridotte",
+    "تقليل طوابير الانتظار"
+  ],
+  [
+    "Approval queue",
+    "File d’approbation",
+    "Cola de aprobaciones",
+    "Coda approvazioni",
+    "قائمة الموافقات"
+  ],
+  [
+    "Conflict register",
+    "Registre des conflits",
+    "Registro de conflictos",
+    "Registro conflitti",
+    "سجل التعارضات"
+  ],
+  ["Severity", "Gravité", "Gravedad", "Gravità", "الخطورة"],
+  [
+    "All severities",
+    "Toutes les gravités",
+    "Todas las gravedades",
+    "Tutte le gravità",
+    "جميع المستويات"
+  ],
+  [
+    "All departments",
+    "Tous les services",
+    "Todos los departamentos",
+    "Tutti i reparti",
+    "جميع الأقسام"
+  ],
+  [
+    "Any impact",
+    "Tous les impacts",
+    "Cualquier impacto",
+    "Qualsiasi impatto",
+    "أي أثر"
+  ],
+  [
+    "No decisions",
+    "Aucune décision",
+    "Sin decisiones",
+    "Nessuna decisione",
+    "لا توجد قرارات"
+  ],
+  [
+    "Resolve competing department objectives within hotel capacity.",
+    "Arbitrez les objectifs des services selon la capacité de l’hôtel.",
+    "Resuelva objetivos en conflicto según la capacidad del hotel.",
+    "Bilancia gli obiettivi dei reparti entro la capacità dell’hotel.",
+    "وازن بين أهداف الأقسام ضمن قدرة الفندق."
+  ],
+  [
+    "Review recommendations and track executive decisions.",
+    "Examinez les recommandations et suivez les décisions de direction.",
+    "Revise recomendaciones y decisiones ejecutivas.",
+    "Esamina raccomandazioni e decisioni direzionali.",
+    "راجع التوصيات وتابع قرارات الإدارة."
+  ],
+  [
+    "Prioritize decisions by owner, status and financial impact.",
+    "Priorisez les décisions par responsable, statut et impact financier.",
+    "Priorice decisiones por responsable, estado e impacto financiero.",
+    "Ordina decisioni per responsabile, stato e impatto finanziario.",
+    "رتّب القرارات حسب المسؤول والحالة والأثر المالي."
+  ],
+  [
+    "Model configuration",
+    "Configuration du modèle",
+    "Configuración del modelo",
+    "Configurazione modello",
+    "إعداد النموذج"
+  ],
+  [
+    "Optimization problem",
+    "Problème d’optimisation",
+    "Problema de optimización",
+    "Problema di ottimizzazione",
+    "مسألة التحسين"
+  ],
+  [
+    "Model formulation",
+    "Formulation du modèle",
+    "Formulación del modelo",
+    "Formulazione del modello",
+    "صياغة النموذج"
+  ],
+  [
+    "Room readiness",
+    "Disponibilité des chambres",
+    "Habitaciones listas",
+    "Camere pronte",
+    "جاهزية الغرف"
+  ],
+  [
+    "Weekend staffing",
+    "Effectifs du week-end",
+    "Personal de fin de semana",
+    "Personale fine settimana",
+    "طاقم نهاية الأسبوع"
+  ],
+  [
+    "Hard constraints",
+    "Contraintes strictes",
+    "Restricciones obligatorias",
+    "Vincoli rigidi",
+    "القيود الإلزامية"
+  ],
+  [
+    "Required units",
+    "Unités requises",
+    "Unidades requeridas",
+    "Unità richieste",
+    "الوحدات المطلوبة"
+  ],
+  [
+    "Available units",
+    "Unités disponibles",
+    "Unidades disponibles",
+    "Unità disponibili",
+    "الوحدات المتاحة"
+  ],
+  [
+    "Cost ceiling (EUR)",
+    "Plafond de coût (EUR)",
+    "Límite de coste (EUR)",
+    "Limite di costo (EUR)",
+    "سقف التكلفة باليورو"
+  ],
+  [
+    "Maximum teams",
+    "Nombre maximal d’équipes",
+    "Equipos máximos",
+    "Squadre massime",
+    "الحد الأقصى للفرق"
+  ],
+  [
+    "Allow staged delivery",
+    "Autoriser une livraison échelonnée",
+    "Permitir entrega escalonada",
+    "Consenti consegna scaglionata",
+    "السماح بالتسليم المتدرج"
+  ],
+  [
+    "Objective weights",
+    "Pondération des objectifs",
+    "Pesos de objetivos",
+    "Pesi degli obiettivi",
+    "أوزان الأهداف"
+  ],
+  [
+    "Financial contribution",
+    "Contribution financière",
+    "Contribución financiera",
+    "Contributo finanziario",
+    "المساهمة المالية"
+  ],
+  [
+    "Service quality",
+    "Qualité de service",
+    "Calidad del servicio",
+    "Qualità del servizio",
+    "جودة الخدمة"
+  ],
+  [
+    "Service target (%)",
+    "Objectif de service (%)",
+    "Objetivo de servicio (%)",
+    "Obiettivo servizio (%)",
+    "هدف الخدمة ٪"
+  ],
+  [
+    "Planning horizon (days)",
+    "Horizon de planification (jours)",
+    "Horizonte de planificación (días)",
+    "Orizzonte di pianificazione (giorni)",
+    "أفق التخطيط بالأيام"
+  ],
+  [
+    "Time limit (seconds)",
+    "Limite de temps (secondes)",
+    "Tiempo límite (segundos)",
+    "Limite di tempo (secondi)",
+    "الحد الزمني بالثواني"
+  ],
+  [
+    "Run demo optimization",
+    "Lancer l’optimisation démo",
+    "Ejecutar optimización demo",
+    "Avvia ottimizzazione demo",
+    "تشغيل التحسين التجريبي"
+  ],
+  [
+    "Optimization results",
+    "Résultats d’optimisation",
+    "Resultados de optimización",
+    "Risultati ottimizzazione",
+    "نتائج التحسين"
+  ],
+  ["Running", "En cours", "En ejecución", "In esecuzione", "قيد التشغيل"],
+  ["Not run", "Non exécuté", "Sin ejecutar", "Non eseguito", "لم يتم التشغيل"],
+  ["Optimal", "Optimal", "Óptimo", "Ottimo", "أمثل"],
+  ["Approximate", "Approché", "Aproximado", "Approssimato", "تقريبي"],
+  [
+    "Timed out",
+    "Délai dépassé",
+    "Tiempo agotado",
+    "Tempo esaurito",
+    "انتهت المهلة"
+  ],
+  ["Candidates", "Candidats", "Candidatos", "Candidati", "البدائل المدروسة"],
+  [
+    "Elapsed time",
+    "Temps écoulé",
+    "Tiempo transcurrido",
+    "Tempo trascorso",
+    "الوقت المنقضي"
+  ],
+  [
+    "Optimality gap",
+    "Écart d’optimalité",
+    "Brecha de optimalidad",
+    "Gap di ottimalità",
+    "فجوة الأمثلية"
+  ],
+  [
+    "Selected plan",
+    "Plan sélectionné",
+    "Plan seleccionado",
+    "Piano selezionato",
+    "الخطة المختارة"
+  ],
+  [
+    "Additional teams",
+    "Équipes supplémentaires",
+    "Equipos adicionales",
+    "Squadre aggiuntive",
+    "الفرق الإضافية"
+  ],
+  [
+    "Staged units",
+    "Unités échelonnées",
+    "Unidades escalonadas",
+    "Unità scaglionate",
+    "الوحدات المتدرجة"
+  ],
+  [
+    "Export calculation",
+    "Exporter le calcul",
+    "Exportar cálculo",
+    "Esporta calcolo",
+    "تصدير الحساب"
+  ],
+  [
+    "Pareto frontier",
+    "Frontière de Pareto",
+    "Frontera de Pareto",
+    "Frontiera di Pareto",
+    "جبهة باريتو"
+  ],
+  [
+    "Budget sensitivity",
+    "Sensibilité au budget",
+    "Sensibilidad al presupuesto",
+    "Sensibilità al budget",
+    "حساسية الميزانية"
+  ],
+  [
+    "Cost ceiling",
+    "Plafond de coût",
+    "Límite de coste",
+    "Limite di costo",
+    "سقف التكلفة"
+  ],
+  [
+    "Finite search exhausted",
+    "Recherche finie exhaustive terminée",
+    "Búsqueda finita completada",
+    "Ricerca finita completata",
+    "اكتمل البحث المحدود"
+  ],
+  [
+    "Time limit reached",
+    "Limite de temps atteinte",
+    "Límite de tiempo alcanzado",
+    "Limite di tempo raggiunto",
+    "تم بلوغ الحد الزمني"
+  ],
+  [
+    "Local finite search evaluates a bounded integer model. Native solver execution requires a backend.",
+    "La recherche locale évalue un modèle entier borné. Les solveurs natifs nécessitent le backend.",
+    "La búsqueda local evalúa un modelo entero acotado. Los solvers nativos requieren backend.",
+    "La ricerca locale valuta un modello intero limitato. I risolutori nativi richiedono il backend.",
+    "يقيّم البحث المحلي نموذجاً صحيحاً محدوداً. تتطلب المحللات الأصلية الخادم الخلفي."
+  ],
+  [
+    "Run the model to evaluate feasible alternatives.",
+    "Lancez le modèle pour évaluer les alternatives réalisables.",
+    "Ejecute el modelo para evaluar alternativas factibles.",
+    "Avvia il modello per valutare alternative ammissibili.",
+    "شغّل النموذج لتقييم البدائل القابلة للتنفيذ."
+  ],
+  [
+    "Feasible alternatives appear after a calculation.",
+    "Les solutions réalisables apparaissent après le calcul.",
+    "Las alternativas factibles aparecen después del cálculo.",
+    "Le alternative ammissibili appaiono dopo il calcolo.",
+    "تظهر البدائل القابلة للتنفيذ بعد الحساب."
+  ],
+  [
+    "No feasible plan within the configured limits.",
+    "Aucun plan réalisable dans les limites configurées.",
+    "Sin plan factible dentro de los límites.",
+    "Nessun piano ammissibile entro i limiti.",
+    "لا توجد خطة قابلة للتنفيذ ضمن الحدود المحددة."
+  ],
+  [
+    "Value outside model limits",
+    "Valeur hors limites du modèle",
+    "Valor fuera de límites",
+    "Valore oltre i limiti",
+    "القيمة خارج حدود النموذج"
+  ],
+  [
+    "Configure constraints and compare feasible operating plans.",
+    "Configurez les contraintes et comparez les plans réalisables.",
+    "Configure restricciones y compare planes factibles.",
+    "Configura vincoli e confronta piani ammissibili.",
+    "حدّد القيود وقارن الخطط التشغيلية الممكنة."
+  ],
+  [
+    "Savings reconciliation",
+    "Rapprochement des économies",
+    "Conciliación de ahorros",
+    "Riconciliazione risparmi",
+    "مطابقة الوفورات"
+  ],
+  [
+    "Estimated savings",
+    "Économies estimées",
+    "Ahorros estimados",
+    "Risparmi stimati",
+    "الوفورات المقدّرة"
+  ],
+  [
+    "Net financial impact",
+    "Impact financier net",
+    "Impacto financiero neto",
+    "Impatto finanziario netto",
+    "الأثر المالي الصافي"
+  ],
+  [
+    "Return on investment",
+    "Retour sur investissement",
+    "Retorno de inversión",
+    "Rendimento investimento",
+    "العائد على الاستثمار"
+  ],
+  [
+    "Implementation costs",
+    "Coûts de mise en œuvre",
+    "Costes de implementación",
+    "Costi di implementazione",
+    "تكاليف التنفيذ"
+  ],
+  [
+    "Subscription costs",
+    "Coûts d’abonnement",
+    "Costes de suscripción",
+    "Costi abbonamento",
+    "تكاليف الاشتراك"
+  ],
+  [
+    "Performance commission",
+    "Commission de performance",
+    "Comisión de rendimiento",
+    "Commissione sui risultati",
+    "عمولة الأداء"
+  ],
+  [
+    "Commission basis",
+    "Assiette de commission",
+    "Base de comisión",
+    "Base commissione",
+    "أساس العمولة"
+  ],
+  [
+    "Payback period",
+    "Délai de retour",
+    "Plazo de recuperación",
+    "Periodo di recupero",
+    "فترة الاسترداد"
+  ],
+  ["days", "jours", "días", "giorni", "أيام"],
+  [
+    "Savings by department",
+    "Économies par service",
+    "Ahorros por departamento",
+    "Risparmi per reparto",
+    "الوفورات حسب القسم"
+  ],
+  [
+    "Financial impact",
+    "Impact financier",
+    "Impacto financiero",
+    "Impatto finanziario",
+    "الأثر المالي"
+  ],
+  ["Optimization", "Optimisation", "Optimización", "Ottimizzazione", "التحسين"],
+  [
+    "Profit and loss",
+    "Compte de résultat",
+    "Pérdidas y ganancias",
+    "Conto economico",
+    "الأرباح والخسائر"
+  ],
+  [
+    "Financial analysis",
+    "Analyse financière",
+    "Análisis financiero",
+    "Analisi finanziaria",
+    "التحليل المالي"
+  ],
+  [
+    "Department budgets",
+    "Budgets des services",
+    "Presupuestos de departamentos",
+    "Budget dei reparti",
+    "ميزانيات الأقسام"
+  ],
+  [
+    "Cash flow",
+    "Trésorerie",
+    "Flujo de caja",
+    "Flusso di cassa",
+    "التدفق النقدي"
+  ],
+  [
+    "Capital expenditure",
+    "Dépenses d’investissement",
+    "Inversión de capital",
+    "Spese in conto capitale",
+    "النفقات الرأسمالية"
+  ],
+  [
+    "Cost center",
+    "Centre de coûts",
+    "Centro de costes",
+    "Centro di costo",
+    "مركز التكلفة"
+  ],
+  ["Budget", "Budget", "Presupuesto", "Budget", "الميزانية"],
+  [
+    "Budget variance",
+    "Écart budgétaire",
+    "Variación presupuestaria",
+    "Scostamento budget",
+    "فرق الميزانية"
+  ],
+  ["Period", "Période", "Período", "Periodo", "الفترة"],
+  ["Receipts", "Encaissements", "Cobros", "Incassi", "المقبوضات"],
+  ["Payments", "Décaissements", "Pagos", "Pagamenti", "المدفوعات"],
+  [
+    "Operating balance",
+    "Solde d’exploitation",
+    "Saldo operativo",
+    "Saldo operativo",
+    "الرصيد التشغيلي"
+  ],
+  ["Investment", "Investissement", "Inversión", "Investimento", "الاستثمار"],
+  ["Proposed", "Proposé", "Propuesto", "Proposto", "مقترح"],
+  [
+    "Baseline comparison",
+    "Comparaison à la référence",
+    "Comparación con referencia",
+    "Confronto riferimento",
+    "المقارنة المرجعية"
+  ],
+  ["Metric", "Indicateur", "Indicador", "Indicatore", "المؤشر"],
+  [
+    "Prior month",
+    "Mois précédent",
+    "Mes anterior",
+    "Mese precedente",
+    "الشهر السابق"
+  ],
+  [
+    "Selected period",
+    "Période sélectionnée",
+    "Período seleccionado",
+    "Periodo selezionato",
+    "الفترة المختارة"
+  ],
+  ["Variance", "Écart", "Variación", "Scostamento", "الفرق"],
+  [
+    "Verified savings and projected opportunities are tracked separately.",
+    "Les économies vérifiées et les opportunités projetées disposent de leur propre suivi.",
+    "Los ahorros verificados y las oportunidades previstas tienen seguimiento separado.",
+    "I risparmi verificati e le opportunità previste hanno registri dedicati.",
+    "تُتابع الوفورات المتحققة والفرص المتوقعة بشكل منفصل."
+  ],
+  [
+    "Each decision is counted once.",
+    "Chaque décision est comptabilisée une seule fois.",
+    "Cada decisión se cuenta una vez.",
+    "Ogni decisione viene conteggiata una volta.",
+    "يُحتسب كل قرار مرة واحدة."
+  ],
+  [
+    "Track realized savings, fees and the return on implementation.",
+    "Suivez les économies réalisées, les frais et le retour sur investissement.",
+    "Siga ahorros realizados, tarifas y retorno de implementación.",
+    "Monitora risparmi realizzati, costi e rendimento.",
+    "تابع الوفورات المتحققة والرسوم والعائد."
+  ],
+  [
+    "Review profitability, cost centers and budget variance.",
+    "Analysez la rentabilité, les centres de coûts et les écarts budgétaires.",
+    "Revise rentabilidad, centros de costes y variaciones.",
+    "Esamina redditività, centri di costo e scostamenti.",
+    "راجع الربحية ومراكز التكلفة وفروق الميزانية."
+  ],
+  ["Appearance", "Apparence", "Apariencia", "Aspetto", "المظهر"],
+  ["Light", "Clair", "Claro", "Chiaro", "فاتح"],
+  ["Dark", "Sombre", "Oscuro", "Scuro", "داكن"],
+  [
+    "Workspace preferences",
+    "Préférences de l’espace",
+    "Preferencias del espacio",
+    "Preferenze spazio",
+    "تفضيلات مساحة العمل"
+  ],
+  [
+    "Property context",
+    "Établissements autorisés",
+    "Contexto del hotel",
+    "Contesto struttura",
+    "سياق الفندق"
+  ],
+  ["Property", "Établissement", "Hotel", "Struttura", "الفندق"],
+  ["City", "Ville", "Ciudad", "Città", "المدينة"],
+  ["Rooms", "Chambres", "Habitaciones", "Camere", "الغرف"],
+  [
+    "Illustrative exchange rate",
+    "Taux de change indicatif",
+    "Tipo de cambio ilustrativo",
+    "Cambio illustrativo",
+    "سعر صرف توضيحي"
+  ],
+  [
+    "Manage display preferences and property context.",
+    "Gérez l’affichage et le contexte hôtelier.",
+    "Gestione preferencias y contexto del hotel.",
+    "Gestisci preferenze e contesto struttura.",
+    "إدارة تفضيلات العرض وسياق الفندق."
+  ],
+  [
+    "Annual financial report",
+    "Rapport financier annuel",
+    "Informe financiero anual",
+    "Rapporto finanziario annuale",
+    "التقرير المالي السنوي"
+  ],
+  [
+    "Report library",
+    "Bibliothèque de rapports",
+    "Biblioteca de informes",
+    "Raccolta rapporti",
+    "مكتبة التقارير"
+  ],
+  [
+    "Report exported",
+    "Rapport exporté",
+    "Informe exportado",
+    "Rapporto esportato",
+    "تم تصدير التقرير"
+  ],
+  [
+    "Decision activity",
+    "Activité décisionnelle",
+    "Actividad de decisiones",
+    "Attività decisionale",
+    "نشاط القرارات"
+  ],
+  ["Time", "Heure", "Hora", "Ora", "الوقت"],
+  ["Action", "Action", "Acción", "Azione", "الإجراء"],
+  ["Role", "Rôle", "Rol", "Ruolo", "الدور"],
+  [
+    "Follow approval history and comments for this property.",
+    "Consultez l’historique des approbations et commentaires.",
+    "Consulte historial de aprobaciones y comentarios.",
+    "Consulta storico approvazioni e commenti.",
+    "تابع سجل الموافقات والتعليقات للفندق."
+  ],
+  [
+    "Export executive, financial and savings reports for your property.",
+    "Exportez les rapports de direction, financiers et d’économies.",
+    "Exporte informes ejecutivos, financieros y de ahorros.",
+    "Esporta rapporti direzionali, finanziari e risparmi.",
+    "صدّر تقارير الإدارة والمالية والوفورات."
+  ],
+  ["Arrivals", "Arrivées", "Llegadas", "Arrivi", "الوصول"],
+  ["Departures", "Départs", "Salidas", "Partenze", "المغادرة"],
+  [
+    "Available rooms",
+    "Chambres disponibles",
+    "Habitaciones disponibles",
+    "Camere disponibili",
+    "الغرف المتاحة"
+  ],
+  [
+    "Check-in desks",
+    "Comptoirs d’accueil",
+    "Mostradores",
+    "Banchi accoglienza",
+    "مكاتب الاستقبال"
+  ],
+  [
+    "Front desk register",
+    "Registre de réception",
+    "Registro de recepción",
+    "Registro ricevimento",
+    "سجل الاستقبال"
+  ],
+  [
+    "Room inventory",
+    "Inventaire des chambres",
+    "Inventario de habitaciones",
+    "Inventario camere",
+    "مخزون الغرف"
+  ],
+  ["Room", "Chambre", "Habitación", "Camera", "الغرفة"],
+  ["Floor", "Étage", "Planta", "Piano", "الطابق"],
+  [
+    "Room type",
+    "Type de chambre",
+    "Tipo de habitación",
+    "Tipo di camera",
+    "نوع الغرفة"
+  ],
+  ["Reservation", "Réservation", "Reserva", "Prenotazione", "الحجز"],
+  ["Channel", "Canal", "Canal", "Canale", "القناة"],
+  ["Expected", "Attendu", "Previsto", "Previsto", "متوقع"],
+  ["Checked in", "Arrivé", "Registrado", "Registrato", "تم تسجيل الوصول"],
+  ["Checked out", "Parti", "Salida realizada", "Partito", "تم تسجيل المغادرة"],
+  ["Occupied", "Occupée", "Ocupada", "Occupata", "مشغولة"],
+  ["Available", "Disponible", "Disponible", "Disponibile", "متاحة"],
+  ["Ready", "Prête", "Lista", "Pronta", "جاهزة"],
+  ["Cleaning", "Nettoyage", "Limpieza", "Pulizia", "تنظيف"],
+  ["Classic", "Classique", "Clásica", "Classica", "كلاسيكية"],
+  ["Deluxe", "Deluxe", "Deluxe", "Deluxe", "ديلوكس"],
+  ["Suite", "Suite", "Suite", "Suite", "جناح"],
+  [
+    "Cleaning schedule",
+    "Planning de nettoyage",
+    "Programa de limpieza",
+    "Piano pulizie",
+    "جدول التنظيف"
+  ],
+  [
+    "Room releases by team and shift",
+    "Disponibilité par équipe et créneau",
+    "Entrega por equipo y turno",
+    "Rilascio camere per squadra e turno",
+    "تسليم الغرف حسب الفريق والوردية"
+  ],
+  ["Team", "Équipe", "Equipo", "Squadra", "الفريق"],
+  ["Assign", "Affecter", "Asignar", "Assegna", "تعيين"],
+  [
+    "Workload balance",
+    "Répartition de la charge",
+    "Equilibrio de carga",
+    "Bilanciamento carico",
+    "توازن عبء العمل"
+  ],
+  [
+    "Rooms to clean",
+    "Chambres à nettoyer",
+    "Habitaciones a limpiar",
+    "Camere da pulire",
+    "الغرف المطلوب تنظيفها"
+  ],
+  ["Capacity", "Capacité", "Capacidad", "Capacità", "القدرة"],
+  [
+    "Minutes per room",
+    "Minutes par chambre",
+    "Minutos por habitación",
+    "Minuti per camera",
+    "دقائق لكل غرفة"
+  ],
+  [
+    "Overtime hours",
+    "Heures supplémentaires",
+    "Horas extra",
+    "Straordinari",
+    "الساعات الإضافية"
+  ],
+  [
+    "Maintenance calendar",
+    "Calendrier de maintenance",
+    "Calendario de mantenimiento",
+    "Calendario manutenzione",
+    "تقويم الصيانة"
+  ],
+  ["Service", "Intervention", "Intervención", "Intervento", "تدخل"],
+  [
+    "Intervention schedule",
+    "Planning d’intervention",
+    "Programa de intervenciones",
+    "Programma interventi",
+    "جدول التدخلات"
+  ],
+  [
+    "Work order",
+    "Bon d’intervention",
+    "Orden de trabajo",
+    "Ordine di lavoro",
+    "أمر العمل"
+  ],
+  ["Asset", "Équipement", "Equipo", "Attrezzatura", "المعدات"],
+  ["Type", "Type", "Tipo", "Tipo", "النوع"],
+  ["Technician", "Technicien", "Técnico", "Tecnico", "الفني"],
+  ["Cost", "Coût", "Coste", "Costo", "التكلفة"],
+  ["Scheduled", "Planifiée", "Programada", "Programmata", "مجدولة"],
+  ["Completed", "Terminée", "Completada", "Completata", "مكتملة"],
+  ["Preventive", "Préventive", "Preventiva", "Preventiva", "وقائية"],
+  ["Corrective", "Corrective", "Correctiva", "Correttiva", "تصحيحية"],
+  [
+    "Air handler",
+    "Centrale de traitement d’air",
+    "Unidad de aire",
+    "Unità trattamento aria",
+    "وحدة معالجة الهواء"
+  ],
+  [
+    "Service lift",
+    "Monte-charge",
+    "Montacargas",
+    "Montacarichi",
+    "مصعد الخدمة"
+  ],
+  [
+    "Fan coil",
+    "Ventilo-convecteur",
+    "Ventiloconvector",
+    "Ventilconvettore",
+    "وحدة ملف المروحة"
+  ],
+  ["Water pump", "Pompe à eau", "Bomba de agua", "Pompa acqua", "مضخة المياه"],
+  [
+    "Shift roster",
+    "Planning des équipes",
+    "Cuadrante de turnos",
+    "Piano turni",
+    "جدول الورديات"
+  ],
+  [
+    "Qualified staff and weekly hours",
+    "Compétences et heures hebdomadaires",
+    "Personal cualificado y horas semanales",
+    "Personale qualificato e ore settimanali",
+    "مهارات الموظفين والساعات الأسبوعية"
+  ],
+  ["Employee", "Employé", "Empleado", "Dipendente", "الموظف"],
+  ["Skill", "Compétence", "Competencia", "Competenza", "المهارة"],
+  ["Shift", "Horaire", "Turno", "Turno", "الوردية"],
+  [
+    "Weekly hours",
+    "Heures hebdomadaires",
+    "Horas semanales",
+    "Ore settimanali",
+    "الساعات الأسبوعية"
+  ],
+  [
+    "Availability",
+    "Disponibilité",
+    "Disponibilidad",
+    "Disponibilità",
+    "التوفر"
+  ],
+  ["On leave", "En congé", "De permiso", "In ferie", "في إجازة"],
+  ["Reception", "Réception", "Recepción", "Ricevimento", "الاستقبال"],
+  ["Inspection", "Inspection", "Inspección", "Ispezione", "الفحص"],
+  ["Electrical", "Électricité", "Electricidad", "Elettrico", "الكهرباء"],
+  ["Kitchen", "Cuisine", "Cocina", "Cucina", "المطبخ"],
+  [
+    "Coverage constraints",
+    "Contraintes de couverture",
+    "Restricciones de cobertura",
+    "Vincoli di copertura",
+    "قيود التغطية"
+  ],
+  ["Constraint", "Contrainte", "Restricción", "Vincolo", "القيد"],
+  ["Target", "Objectif", "Objetivo", "Obiettivo", "الهدف"],
+  [
+    "Current plan",
+    "Plan actuel",
+    "Plan actual",
+    "Piano attuale",
+    "الخطة الحالية"
+  ],
+  [
+    "Minimum rest",
+    "Repos minimum",
+    "Descanso mínimo",
+    "Riposo minimo",
+    "الحد الأدنى للراحة"
+  ],
+  [
+    "Review shift changes",
+    "Vérifier les changements d’horaires",
+    "Revisar cambios de turnos",
+    "Verifica cambi turno",
+    "مراجعة تغييرات الورديات"
+  ],
+  [
+    "Available staff",
+    "Personnel disponible",
+    "Personal disponible",
+    "Personale disponibile",
+    "الطاقم المتاح"
+  ],
+  [
+    "Pricing scenario",
+    "Scénario tarifaire",
+    "Escenario de precios",
+    "Scenario tariffario",
+    "سيناريو الأسعار"
+  ],
+  [
+    "Illustrative demand elasticity of −0.8",
+    "Élasticité illustrative de la demande de −0,8",
+    "Elasticidad ilustrativa de −0,8",
+    "Elasticità illustrativa di −0,8",
+    "مرونة طلب توضيحية قدرها −0.8"
+  ],
+  [
+    "Rate adjustment",
+    "Ajustement tarifaire",
+    "Ajuste de tarifa",
+    "Adeguamento tariffa",
+    "تعديل السعر"
+  ],
+  [
+    "Average daily rate",
+    "Prix moyen journalier",
+    "Tarifa media diaria",
+    "Tariffa media giornaliera",
+    "متوسط السعر اليومي"
+  ],
+  [
+    "Forecast rooms",
+    "Chambres prévues",
+    "Habitaciones previstas",
+    "Camere previste",
+    "الغرف المتوقعة"
+  ],
+  [
+    "Expected room revenue",
+    "Revenus chambres attendus",
+    "Ingresos previstos de habitaciones",
+    "Ricavi camere previsti",
+    "إيرادات الغرف المتوقعة"
+  ],
+  [
+    "Channel economics",
+    "Rentabilité des canaux",
+    "Rentabilidad de canales",
+    "Redditività canali",
+    "اقتصاديات القنوات"
+  ],
+  [
+    "Booking channel",
+    "Canal de réservation",
+    "Canal de reserva",
+    "Canale prenotazione",
+    "قناة الحجز"
+  ],
+  ["Share", "Part", "Cuota", "Quota", "الحصة"],
+  ["Commission", "Commission", "Comisión", "Commissione", "العمولة"],
+  ["Net rate", "Tarif net", "Tarifa neta", "Tariffa netta", "السعر الصافي"],
+  ["Direct", "Direct", "Directo", "Diretto", "مباشر"],
+  ["Corporate", "Entreprise", "Empresa", "Aziendale", "الشركات"],
+  [
+    "Breakfast production",
+    "Production du petit-déjeuner",
+    "Producción del desayuno",
+    "Produzione colazione",
+    "إنتاج الإفطار"
+  ],
+  [
+    "Expected covers and production buffer",
+    "Couverts prévus et marge de production",
+    "Cubiertos previstos y margen",
+    "Coperti previsti e margine",
+    "عدد الوجبات المتوقع وهامش الإنتاج"
+  ],
+  [
+    "Production buffer",
+    "Marge de production",
+    "Margen de producción",
+    "Margine produzione",
+    "هامش الإنتاج"
+  ],
+  [
+    "Expected covers",
+    "Couverts prévus",
+    "Cubiertos previstos",
+    "Coperti previsti",
+    "عدد الوجبات المتوقع"
+  ],
+  ["Portions", "Portions", "Porciones", "Porzioni", "الحصص"],
+  [
+    "Menu cost",
+    "Coût du menu",
+    "Coste del menú",
+    "Costo menu",
+    "تكلفة القائمة"
+  ],
+  [
+    "Surplus portions",
+    "Portions excédentaires",
+    "Porciones sobrantes",
+    "Porzioni in eccesso",
+    "الحصص الزائدة"
+  ],
+  [
+    "Kitchen inventory",
+    "Stocks de cuisine",
+    "Inventario de cocina",
+    "Scorte cucina",
+    "مخزون المطبخ"
+  ],
+  ["Ingredient", "Ingrédient", "Ingrediente", "Ingrediente", "المكوّن"],
+  [
+    "Required kg",
+    "Besoins en kg",
+    "Necesidad en kg",
+    "Fabbisogno kg",
+    "الاحتياج بالكيلوغرام"
+  ],
+  [
+    "Stock kg",
+    "Stock en kg",
+    "Existencias kg",
+    "Scorte kg",
+    "المخزون بالكيلوغرام"
+  ],
+  [
+    "Purchase kg",
+    "Achats en kg",
+    "Compra kg",
+    "Acquisto kg",
+    "الشراء بالكيلوغرام"
+  ],
+  ["Fruit", "Fruits", "Fruta", "Frutta", "الفاكهة"],
+  ["Bread", "Pain", "Pan", "Pane", "الخبز"],
+  ["Yogurt", "Yaourt", "Yogur", "Yogurt", "الزبادي"],
+  ["Eggs", "Œufs", "Huevos", "Uova", "البيض"],
+  [
+    "Supplier comparison",
+    "Comparaison des fournisseurs",
+    "Comparación de proveedores",
+    "Confronto fornitori",
+    "مقارنة الموردين"
+  ],
+  [
+    "Quoted cost and delivery risk",
+    "Devis et risque de livraison",
+    "Coste cotizado y riesgo",
+    "Costo preventivato e rischio",
+    "تكلفة العرض ومخاطر التسليم"
+  ],
+  ["Supplier", "Fournisseur", "Proveedor", "Fornitore", "المورّد"],
+  ["Supply", "Fourniture", "Suministro", "Fornitura", "التوريد"],
+  [
+    "Unit cost",
+    "Coût unitaire",
+    "Coste unitario",
+    "Costo unitario",
+    "تكلفة الوحدة"
+  ],
+  ["Lead time", "Délai", "Plazo", "Tempi consegna", "مهلة التوريد"],
+  [
+    "Purchase order",
+    "Bon de commande",
+    "Pedido",
+    "Ordine di acquisto",
+    "أمر الشراء"
+  ],
+  [
+    "Hotel amenities",
+    "Produits d’accueil",
+    "Artículos de cortesía",
+    "Prodotti cortesia",
+    "مستلزمات الضيافة"
+  ],
+  [
+    "Fresh produce",
+    "Produits frais",
+    "Productos frescos",
+    "Prodotti freschi",
+    "المنتجات الطازجة"
+  ],
+  [
+    "Clean linen",
+    "Linge propre",
+    "Ropa limpia",
+    "Biancheria pulita",
+    "البياضات النظيفة"
+  ],
+  [
+    "Draft order",
+    "Préparer une commande",
+    "Preparar pedido",
+    "Prepara ordine",
+    "إعداد طلب"
+  ],
+  [
+    "Edit draft",
+    "Modifier le brouillon",
+    "Editar borrador",
+    "Modifica bozza",
+    "تعديل المسودة"
+  ],
+  [
+    "Purchase order drafts",
+    "Brouillons de commandes",
+    "Borradores de pedidos",
+    "Bozze ordini",
+    "مسودات أوامر الشراء"
+  ],
+  [
+    "No purchase order drafts",
+    "Aucun brouillon de commande",
+    "Sin borradores de pedidos",
+    "Nessuna bozza ordine",
+    "لا توجد مسودات طلبات"
+  ],
+  ["Quantity", "Quantité", "Cantidad", "Quantità", "الكمية"],
+  ["Draft", "Brouillon", "Borrador", "Bozza", "مسودة"],
+  [
+    "Save draft",
+    "Enregistrer le brouillon",
+    "Guardar borrador",
+    "Salva bozza",
+    "حفظ المسودة"
+  ],
+  [
+    "Local planning draft",
+    "Brouillon de planification local",
+    "Borrador de planificación local",
+    "Bozza di pianificazione locale",
+    "مسودة تخطيط محلية"
+  ],
+  [
+    "Assigned employee",
+    "Employé affecté",
+    "Empleado asignado",
+    "Dipendente assegnato",
+    "الموظف المعيّن"
+  ],
+  ["Assignment", "Affectation", "Asignación", "Assegnazione", "التعيين"],
+  [
+    "Operating day",
+    "Journée d’exploitation",
+    "Día operativo",
+    "Giorno operativo",
+    "يوم التشغيل"
+  ],
+  [
+    "Related conflicts",
+    "Conflits associés",
+    "Conflictos relacionados",
+    "Conflitti collegati",
+    "التعارضات ذات الصلة"
+  ],
+  [
+    "Undo last edit",
+    "Annuler la dernière modification",
+    "Deshacer última edición",
+    "Annulla ultima modifica",
+    "التراجع عن آخر تعديل"
+  ],
+  [
+    "Building load profile",
+    "Profil de consommation du bâtiment",
+    "Perfil de carga del edificio",
+    "Profilo carico edificio",
+    "منحنى حمل المبنى"
+  ],
+  ["Zone", "Zone", "Zona", "Zona", "المنطقة"],
+  [
+    "All zones",
+    "Toutes les zones",
+    "Todas las zonas",
+    "Tutte le zone",
+    "جميع المناطق"
+  ],
+  [
+    "Guest floors",
+    "Étages clients",
+    "Plantas de huéspedes",
+    "Piani ospiti",
+    "طوابق الضيوف"
+  ],
+  ["Laundry", "Blanchisserie", "Lavandería", "Lavanderia", "المغسلة"],
+  ["HVAC", "CVC", "Climatización", "Climatizzazione", "التكييف والتهوية"],
+  [
+    "Zone consumption",
+    "Consommation par zone",
+    "Consumo por zona",
+    "Consumi per zona",
+    "استهلاك المناطق"
+  ],
+  [
+    "Electricity (kWh)",
+    "Électricité (kWh)",
+    "Electricidad (kWh)",
+    "Elettricità (kWh)",
+    "الكهرباء (kWh)"
+  ],
+  ["Water (m³)", "Eau (m³)", "Agua (m³)", "Acqua (m³)", "الماء (م³)"],
+  [
+    "Energy cost",
+    "Coût énergétique",
+    "Coste energético",
+    "Costo energetico",
+    "تكلفة الطاقة"
+  ],
+  [
+    "Scenario parameters",
+    "Paramètres du scénario",
+    "Parámetros del escenario",
+    "Parametri scenario",
+    "معاملات السيناريو"
+  ],
+  ["Scenario", "Scénario", "Escenario", "Scenario", "السيناريو"],
+  ["Baseline", "Référence", "Referencia", "Riferimento", "المرجع"],
+  [
+    "Peak occupancy",
+    "Pointe d’occupation",
+    "Pico de ocupación",
+    "Picco occupazione",
+    "ذروة الإشغال"
+  ],
+  [
+    "Energy price shock",
+    "Hausse du prix de l’énergie",
+    "Aumento del precio energético",
+    "Aumento prezzo energia",
+    "صدمة أسعار الطاقة"
+  ],
+  [
+    "Staff shortage",
+    "Sous-effectif",
+    "Escasez de personal",
+    "Carenza personale",
+    "نقص الموظفين"
+  ],
+  [
+    "Maintenance block",
+    "Chambres en maintenance",
+    "Bloque de mantenimiento",
+    "Blocco manutenzione",
+    "إغلاق للصيانة"
+  ],
+  [
+    "Group arrival",
+    "Arrivée d’un groupe",
+    "Llegada de grupo",
+    "Arrivo gruppo",
+    "وصول مجموعة"
+  ],
+  [
+    "Winter closure",
+    "Fermeture hivernale",
+    "Cierre invernal",
+    "Chiusura invernale",
+    "إغلاق شتوي"
+  ],
+  ["Custom", "Personnalisé", "Personalizado", "Personalizzato", "مخصص"],
+  [
+    "Occupancy change (%)",
+    "Variation d’occupation (%)",
+    "Cambio de ocupación (%)",
+    "Variazione occupazione (%)",
+    "تغير الإشغال ٪"
+  ],
+  [
+    "Electricity price change (%)",
+    "Variation du prix d’électricité (%)",
+    "Cambio de precio eléctrico (%)",
+    "Variazione prezzo elettricità (%)",
+    "تغير سعر الكهرباء ٪"
+  ],
+  [
+    "Unavailable employees",
+    "Employés indisponibles",
+    "Empleados no disponibles",
+    "Dipendenti indisponibili",
+    "الموظفون غير المتاحين"
+  ],
+  [
+    "Rooms under maintenance",
+    "Chambres en maintenance",
+    "Habitaciones en mantenimiento",
+    "Camere in manutenzione",
+    "الغرف قيد الصيانة"
+  ],
+  [
+    "Additional group rooms",
+    "Chambres supplémentaires du groupe",
+    "Habitaciones extra para grupo",
+    "Camere aggiuntive gruppo",
+    "غرف المجموعة الإضافية"
+  ],
+  [
+    "Closed floors",
+    "Étages fermés",
+    "Plantas cerradas",
+    "Piani chiusi",
+    "الطوابق المغلقة"
+  ],
+  [
+    "Save scenario",
+    "Enregistrer le scénario",
+    "Guardar escenario",
+    "Salva scenario",
+    "حفظ السيناريو"
+  ],
+  [
+    "Scenario saved",
+    "Scénario enregistré",
+    "Escenario guardado",
+    "Scenario salvato",
+    "تم حفظ السيناريو"
+  ],
+  [
+    "Daily scenario comparison",
+    "Comparaison des scénarios journaliers",
+    "Comparación de escenarios diarios",
+    "Confronto scenari giornalieri",
+    "مقارنة السيناريوهات اليومية"
+  ],
+  [
+    "Rooms served",
+    "Chambres desservies",
+    "Habitaciones atendidas",
+    "Camere servite",
+    "الغرف المخدومة"
+  ],
+  [
+    "Unserved rooms",
+    "Chambres non desservies",
+    "Habitaciones sin atender",
+    "Camere non servite",
+    "الغرف غير المخدومة"
+  ],
+  ["Demand", "Demande", "Demanda", "Domanda", "الطلب"],
+  [
+    "Service capacity",
+    "Capacité de service",
+    "Capacidad de servicio",
+    "Capacità di servizio",
+    "قدرة الخدمة"
+  ],
+  [
+    "Room revenue change",
+    "Variation des revenus chambres",
+    "Variación de ingresos de habitaciones",
+    "Variazione ricavi camere",
+    "تغير إيرادات الغرف"
+  ],
+  [
+    "Variable costs",
+    "Coûts variables",
+    "Costes variables",
+    "Costi variabili",
+    "التكاليف المتغيرة"
+  ],
+  [
+    "Additional energy cost",
+    "Coût énergétique additionnel",
+    "Coste energético adicional",
+    "Costo energia aggiuntivo",
+    "تكلفة الطاقة الإضافية"
+  ],
+  [
+    "Staff relief",
+    "Renfort de personnel",
+    "Refuerzo de personal",
+    "Supporto personale",
+    "تعزيز الموظفين"
+  ],
+  [
+    "Operational risks",
+    "Risques opérationnels",
+    "Riesgos operativos",
+    "Rischi operativi",
+    "المخاطر التشغيلية"
+  ],
+  [
+    "Demand exceeds service capacity. Review staged arrivals or coverage.",
+    "La demande dépasse la capacité de service. Étudiez des arrivées échelonnées ou des renforts.",
+    "La demanda supera la capacidad. Revise llegadas escalonadas o cobertura.",
+    "La domanda supera la capacità. Valuta arrivi scaglionati o rinforzi.",
+    "الطلب يتجاوز قدرة الخدمة. راجع الوصول المتدرج أو تعزيز التغطية."
+  ],
+  [
+    "Capacity covers the simulated demand.",
+    "La capacité couvre la demande simulée.",
+    "La capacidad cubre la demanda simulada.",
+    "La capacità copre la domanda simulata.",
+    "تغطي القدرة الطلب في المحاكاة."
+  ],
+  ["Assumptions", "Hypothèses", "Supuestos", "Ipotesi", "الافتراضات"],
+  [
+    "occupied room",
+    "chambre occupée",
+    "habitación ocupada",
+    "camera occupata",
+    "غرفة مشغولة"
+  ],
+  [
+    "rooms per absent employee",
+    "chambres par employé absent",
+    "habitaciones por empleado ausente",
+    "camere per dipendente assente",
+    "غرف لكل موظف غائب"
+  ],
+  [
+    "Export scenario",
+    "Exporter le scénario",
+    "Exportar escenario",
+    "Esporta scenario",
+    "تصدير السيناريو"
+  ],
+  [
+    "Scenario history",
+    "Historique des scénarios",
+    "Historial de escenarios",
+    "Cronologia scenari",
+    "سجل السيناريوهات"
+  ],
+  [
+    "Load scenario",
+    "Charger le scénario",
+    "Cargar escenario",
+    "Carica scenario",
+    "تحميل السيناريو"
+  ],
+  [
+    "No saved scenarios",
+    "Aucun scénario enregistré",
+    "Sin escenarios guardados",
+    "Nessuno scenario salvato",
+    "لا توجد سيناريوهات محفوظة"
+  ],
+  [
+    "Compare a change in operations with the daily baseline.",
+    "Comparez une modification des opérations à la référence journalière.",
+    "Compare cambios operativos con la referencia diaria.",
+    "Confronta modifiche operative con il riferimento giornaliero.",
+    "قارن التغيير التشغيلي بالمرجع اليومي."
+  ],
+  [
+    "Staffing plan",
+    "Plan d’effectifs",
+    "Plan de personal",
+    "Piano personale",
+    "خطة التوظيف"
+  ],
+  [
+    "Preventive maintenance",
+    "Maintenance préventive",
+    "Mantenimiento preventivo",
+    "Manutenzione preventiva",
+    "الصيانة الوقائية"
+  ],
+  [
+    "Supplier contracts",
+    "Contrats fournisseurs",
+    "Contratos de proveedores",
+    "Contratti fornitori",
+    "عقود الموردين"
+  ],
+  [
+    "Reopening preparation",
+    "Préparation de réouverture",
+    "Preparación reapertura",
+    "Preparazione riapertura",
+    "التحضير لإعادة الافتتاح"
+  ],
+  [
+    "Capital investment",
+    "Investissement",
+    "Inversión de capital",
+    "Investimento capitale",
+    "الاستثمار الرأسمالي"
+  ],
+  [
+    "2026 occupancy outlook",
+    "Prévisions d’occupation 2026",
+    "Previsión de ocupación 2026",
+    "Previsione occupazione 2026",
+    "توقعات الإشغال 2026"
+  ],
+  [
+    "Select a month to model a partial closure.",
+    "Sélectionnez un mois pour étudier une fermeture partielle.",
+    "Seleccione un mes para modelar un cierre parcial.",
+    "Seleziona un mese per simulare una chiusura parziale.",
+    "اختر شهراً لمحاكاة إغلاق جزئي."
+  ],
+  [
+    "Floors to close",
+    "Étages à fermer",
+    "Plantas a cerrar",
+    "Piani da chiudere",
+    "الطوابق المراد إغلاقها"
+  ],
+  [
+    "Planning activity",
+    "Activité planifiée",
+    "Actividad planificada",
+    "Attività pianificata",
+    "النشاط المخطط"
+  ],
+  [
+    "Save monthly plan",
+    "Enregistrer le plan mensuel",
+    "Guardar plan mensual",
+    "Salva piano mensile",
+    "حفظ الخطة الشهرية"
+  ],
+  [
+    "Closure comparison",
+    "Comparaison de fermeture",
+    "Comparación de cierre",
+    "Confronto chiusura",
+    "مقارنة الإغلاق"
+  ],
+  [
+    "Full operation",
+    "Exploitation complète",
+    "Operación completa",
+    "Operatività completa",
+    "تشغيل كامل"
+  ],
+  [
+    "Closure scenario",
+    "Scénario de fermeture",
+    "Escenario de cierre",
+    "Scenario chiusura",
+    "سيناريو الإغلاق"
+  ],
+  [
+    "Required attendants",
+    "Employés d’étage requis",
+    "Personal de pisos requerido",
+    "Addetti ai piani necessari",
+    "موظفو التدبير المطلوبون"
+  ],
+  [
+    "Avoided operating cost",
+    "Charges évitées",
+    "Coste operativo evitado",
+    "Costo operativo evitato",
+    "تكلفة التشغيل المتجنبة"
+  ],
+  [
+    "Annual operating plan",
+    "Plan annuel d’exploitation",
+    "Plan operativo anual",
+    "Piano operativo annuale",
+    "خطة التشغيل السنوية"
+  ],
+  ["Activity", "Activité", "Actividad", "Attività", "النشاط"],
+  [
+    "Normal operation",
+    "Exploitation normale",
+    "Operación normal",
+    "Operatività normale",
+    "التشغيل العادي"
+  ],
+  [
+    "Plan staffing, closures and investment across the operating year.",
+    "Planifiez les effectifs, fermetures et investissements sur l’année.",
+    "Planifique personal, cierres e inversiones durante el año.",
+    "Pianifica personale, chiusure e investimenti annuali.",
+    "خطط للموظفين والإغلاقات والاستثمارات طوال السنة."
+  ],
+  [
+    "Dependency explorer",
+    "Explorateur des dépendances",
+    "Explorador de dependencias",
+    "Esplora dipendenze",
+    "مستكشف الترابطات"
+  ],
+  [
+    "Dependency mode",
+    "Mode de dépendance",
+    "Modo de dependencia",
+    "Modalità dipendenze",
+    "وضع الترابط"
+  ],
+  [
+    "Direct dependencies",
+    "Dépendances directes",
+    "Dependencias directas",
+    "Dipendenze dirette",
+    "الترابطات المباشرة"
+  ],
+  [
+    "direct dependencies",
+    "dépendances directes",
+    "dependencias directas",
+    "dipendenze dirette",
+    "ترابطات مباشرة"
+  ],
+  [
+    "Impact propagation",
+    "Propagation de l’impact",
+    "Propagación del impacto",
+    "Propagazione impatto",
+    "انتشار الأثر"
+  ],
+  [
+    "Conflict path",
+    "Chemin du conflit",
+    "Ruta del conflicto",
+    "Percorso conflitto",
+    "مسار التعارض"
+  ],
+  [
+    "Find resource",
+    "Rechercher une ressource",
+    "Buscar recurso",
+    "Cerca risorsa",
+    "البحث عن مورد"
+  ],
+  [
+    "Fit graph",
+    "Ajuster le graphe",
+    "Ajustar grafo",
+    "Adatta grafo",
+    "ملاءمة الشبكة"
+  ],
+  [
+    "Full screen",
+    "Plein écran",
+    "Pantalla completa",
+    "Schermo intero",
+    "ملء الشاشة"
+  ],
+  [
+    "Exit full screen",
+    "Quitter le plein écran",
+    "Salir de pantalla completa",
+    "Esci da schermo intero",
+    "الخروج من ملء الشاشة"
+  ],
+  [
+    "Select resource",
+    "Sélectionner une ressource",
+    "Seleccionar recurso",
+    "Seleziona risorsa",
+    "اختيار المورد"
+  ],
+  [
+    "Planned room sales",
+    "Ventes de chambres prévues",
+    "Ventas previstas de habitaciones",
+    "Vendite camere previste",
+    "مبيعات الغرف المخططة"
+  ],
+  [
+    "Attendant pool",
+    "Équipe des étages",
+    "Personal de pisos",
+    "Addetti ai piani",
+    "طاقم التدبير الفندقي"
+  ],
+  [
+    "Linen carts",
+    "Chariots de linge",
+    "Carros de ropa",
+    "Carrelli biancheria",
+    "عربات البياضات"
+  ],
+  [
+    "Linen partner",
+    "Prestataire linge",
+    "Proveedor de ropa",
+    "Fornitore biancheria",
+    "شريك البياضات"
+  ],
+  [
+    "Overtime budget",
+    "Budget d’heures supplémentaires",
+    "Presupuesto horas extra",
+    "Budget straordinari",
+    "ميزانية الساعات الإضافية"
+  ],
+  [
+    "Ready rooms",
+    "Chambres prêtes",
+    "Habitaciones listas",
+    "Camere pronte",
+    "الغرف الجاهزة"
+  ],
+  [
+    "Check-in deadline",
+    "Heure limite d’arrivée",
+    "Hora límite de entrada",
+    "Scadenza check-in",
+    "موعد تسجيل الوصول"
+  ],
+  ["Equipment", "Équipement", "Equipamiento", "Attrezzature", "المعدات"],
+  ["Inventory", "Stocks", "Inventario", "Scorte", "المخزون"],
+  ["Employees", "Employés", "Empleados", "Dipendenti", "الموظفون"],
+  [
+    "Trace resources, operating constraints and decision dependencies.",
+    "Explorez les ressources, contraintes et dépendances décisionnelles.",
+    "Explore recursos, restricciones y dependencias de decisiones.",
+    "Esplora risorse, vincoli e dipendenze decisionali.",
+    "استكشف الموارد والقيود وترابطات القرارات."
+  ],
+  [
+    "Inspect rooms, guest flow and operational capacity by floor.",
+    "Inspectez les chambres, flux clients et capacités par étage.",
+    "Inspeccione habitaciones, flujos y capacidad por planta.",
+    "Esamina camere, flussi e capacità per piano.",
+    "استعرض الغرف وتدفق الضيوف والقدرة حسب الطابق."
+  ],
+  [
+    "Recorded snapshot",
+    "Instantané enregistré",
+    "Captura registrada",
+    "Istantanea registrata",
+    "لقطة مسجلة"
+  ],
+  ["Simulation", "Simulation", "Simulación", "Simulazione", "محاكاة"],
+  [
+    "Data mode",
+    "Mode des données",
+    "Modo de datos",
+    "Modalità dati",
+    "وضع البيانات"
+  ],
+  [
+    "Floor plan",
+    "Plan d’étage",
+    "Plano de planta",
+    "Pianta del piano",
+    "مخطط الطابق"
+  ],
+  [
+    "Guest corridor",
+    "Couloir clients",
+    "Pasillo de huéspedes",
+    "Corridoio ospiti",
+    "ممر الضيوف"
+  ],
+  [
+    "Simulation time",
+    "Heure simulée",
+    "Hora simulada",
+    "Ora simulata",
+    "وقت المحاكاة"
+  ],
+  ["Pause", "Pause", "Pausar", "Pausa", "إيقاف مؤقت"],
+  [
+    "Play simulation",
+    "Lancer la simulation",
+    "Iniciar simulación",
+    "Avvia simulazione",
+    "تشغيل المحاكاة"
+  ],
+  [
+    "Assigned team",
+    "Équipe affectée",
+    "Equipo asignado",
+    "Squadra assegnata",
+    "الفريق المعيّن"
+  ],
+  [
+    "Floor occupancy",
+    "Occupation de l’étage",
+    "Ocupación de planta",
+    "Occupazione piano",
+    "إشغال الطابق"
+  ],
+  [
+    "Floor utilization",
+    "Utilisation de l’étage",
+    "Utilización de planta",
+    "Utilizzo piano",
+    "استخدام الطابق"
+  ],
+  [
+    "Blocked rooms",
+    "Chambres bloquées",
+    "Habitaciones bloqueadas",
+    "Camere bloccate",
+    "الغرف المحجوزة للصيانة"
+  ],
+  [
+    "Event stream",
+    "Journal des événements",
+    "Flujo de eventos",
+    "Flusso eventi",
+    "تدفق الأحداث"
+  ],
+  [
+    "Morning shift starts",
+    "Début de l’équipe du matin",
+    "Comienza turno de mañana",
+    "Inizio turno mattina",
+    "بداية الوردية الصباحية"
+  ],
+  [
+    "Room inspections begin",
+    "Début des inspections",
+    "Comienzan inspecciones",
+    "Inizio ispezioni camere",
+    "بدء فحص الغرف"
+  ],
+  [
+    "Cleaned rooms released",
+    "Mise à disposition des chambres nettoyées",
+    "Entrega de habitaciones limpias",
+    "Rilascio camere pulite",
+    "إتاحة الغرف النظيفة"
+  ],
+  [
+    "Afternoon arrivals",
+    "Arrivées de l’après-midi",
+    "Llegadas de la tarde",
+    "Arrivi pomeridiani",
+    "وصول بعد الظهر"
+  ],
+  [
+    "Evening energy setback",
+    "Réduction énergétique du soir",
+    "Reducción energética nocturna",
+    "Riduzione energia serale",
+    "خفض الطاقة المسائي"
+  ],
+  [
+    "No events in this interval",
+    "Aucun événement sur cet intervalle",
+    "Sin eventos en este intervalo",
+    "Nessun evento in questo intervallo",
+    "لا توجد أحداث في هذه الفترة"
+  ],
+  ["Connections", "Connexions", "Conexiones", "Connessioni", "الاتصالات"],
+  [
+    "Spreadsheet import",
+    "Import de tableur",
+    "Importación de hoja",
+    "Importazione foglio",
+    "استيراد جدول"
+  ],
+  [
+    "Sync history",
+    "Historique de synchronisation",
+    "Historial de sincronización",
+    "Cronologia sincronizzazione",
+    "سجل المزامنة"
+  ],
+  [
+    "confirmed connections",
+    "connexions confirmées",
+    "conexiones confirmadas",
+    "connessioni confermate",
+    "اتصالات مؤكدة"
+  ],
+  [
+    "Property management system",
+    "Système de gestion hôtelière",
+    "Sistema de gestión hotelera",
+    "Sistema gestione alberghiera",
+    "نظام إدارة الفندق"
+  ],
+  [
+    "Finance & ERP",
+    "Finance et ERP",
+    "Finanzas y ERP",
+    "Finanza e ERP",
+    "المالية وتخطيط الموارد"
+  ],
+  [
+    "Human resources system",
+    "Système RH",
+    "Sistema de recursos humanos",
+    "Sistema risorse umane",
+    "نظام الموارد البشرية"
+  ],
+  [
+    "Point of sale",
+    "Point de vente",
+    "Punto de venta",
+    "Punto vendita",
+    "نقطة البيع"
+  ],
+  [
+    "Maintenance system",
+    "Système de maintenance",
+    "Sistema de mantenimiento",
+    "Sistema manutenzione",
+    "نظام الصيانة"
+  ],
+  [
+    "Building energy system",
+    "Système énergétique du bâtiment",
+    "Sistema energético del edificio",
+    "Sistema energia edificio",
+    "نظام طاقة المبنى"
+  ],
+  [
+    "Connection registry",
+    "Registre des connexions",
+    "Registro de conexiones",
+    "Registro connessioni",
+    "سجل الاتصالات"
+  ],
+  ["Source", "Source", "Origen", "Origine", "المصدر"],
+  ["Connected", "Connecté", "Conectado", "Connesso", "متصل"],
+  ["Disconnected", "Déconnecté", "Desconectado", "Disconnesso", "غير متصل"],
+  [
+    "Syncing",
+    "Synchronisation en cours",
+    "Sincronizando",
+    "Sincronizzazione",
+    "جار المزامنة"
+  ],
+  ["Error", "Erreur", "Error", "Errore", "خطأ"],
+  [
+    "Last sync",
+    "Dernière synchronisation",
+    "Última sincronización",
+    "Ultima sincronizzazione",
+    "آخر مزامنة"
+  ],
+  [
+    "Data quality",
+    "Qualité des données",
+    "Calidad de datos",
+    "Qualità dati",
+    "جودة البيانات"
+  ],
+  ["Never", "Jamais", "Nunca", "Mai", "لم تتم"],
+  ["Inspect", "Examiner", "Inspeccionar", "Esamina", "فحص"],
+  [
+    "Backend confirmation required",
+    "Confirmation du backend requise",
+    "Confirmación del backend requerida",
+    "Conferma backend necessaria",
+    "يلزم تأكيد الخادم"
+  ],
+  ["Testing", "Test en cours", "Probando", "Test in corso", "جار الاختبار"],
+  [
+    "Test connection",
+    "Tester la connexion",
+    "Probar conexión",
+    "Verifica connessione",
+    "اختبار الاتصال"
+  ],
+  [
+    "No backend endpoint configured.",
+    "Aucune adresse de backend configurée.",
+    "Sin endpoint de backend configurado.",
+    "Nessun endpoint backend configurato.",
+    "لم يتم إعداد عنوان للخادم الخلفي."
+  ],
+  [
+    "Connection confirmed by backend.",
+    "Connexion confirmée par le backend.",
+    "Conexión confirmada por el backend.",
+    "Connessione confermata dal backend.",
+    "تم تأكيد الاتصال من الخادم."
+  ],
+  [
+    "Connection was not confirmed.",
+    "La connexion n’a pas été confirmée.",
+    "La conexión no fue confirmada.",
+    "Connessione non confermata.",
+    "لم يتم تأكيد الاتصال."
+  ],
+  [
+    "Synchronization history",
+    "Historique de synchronisation",
+    "Historial de sincronización",
+    "Cronologia sincronizzazione",
+    "سجل المزامنة"
+  ],
+  ["Refresh", "Actualiser", "Actualizar", "Aggiorna", "تحديث"],
+  [
+    "No synchronization events",
+    "Aucun événement de synchronisation",
+    "Sin eventos de sincronización",
+    "Nessun evento sincronizzazione",
+    "لا توجد أحداث مزامنة"
+  ],
+  [
+    "Inspect source connections, validate imports and monitor freshness.",
+    "Examinez les connexions, validez les imports et contrôlez leur fraîcheur.",
+    "Inspeccione conexiones, valide importaciones y compruebe actualización.",
+    "Esamina connessioni, convalida importazioni e monitora aggiornamento.",
+    "افحص الاتصالات وتحقق من الواردات وحداثة البيانات."
+  ],
+  [
+    "Map and validate CSV or Excel records before staging.",
+    "Associez les colonnes et validez les données avant leur préparation.",
+    "Asigne columnas y valide datos antes de prepararlos.",
+    "Associa colonne e convalida dati prima della preparazione.",
+    "اربط الأعمدة وتحقق من البيانات قبل تجهيزها."
+  ],
+  ["Template", "Modèle", "Plantilla", "Modello", "نموذج"],
+  [
+    "Choose a spreadsheet",
+    "Choisir un tableur",
+    "Elegir hoja de cálculo",
+    "Scegli foglio di calcolo",
+    "اختر جدول بيانات"
+  ],
+  [
+    "Upload spreadsheet",
+    "Importer un tableur",
+    "Subir hoja de cálculo",
+    "Carica foglio di calcolo",
+    "رفع جدول بيانات"
+  ],
+  [
+    "Browse files",
+    "Parcourir les fichiers",
+    "Explorar archivos",
+    "Sfoglia file",
+    "تصفح الملفات"
+  ],
+  [
+    "Record identifier",
+    "Identifiant de l’enregistrement",
+    "Identificador del registro",
+    "Identificativo record",
+    "معرّف السجل"
+  ],
+  ["Date (ISO)", "Date (ISO)", "Fecha (ISO)", "Data (ISO)", "التاريخ (ISO)"],
+  ["Date", "Date", "Fecha", "Data", "التاريخ"],
+  [
+    "Numeric value",
+    "Valeur numérique",
+    "Valor numérico",
+    "Valore numerico",
+    "القيمة الرقمية"
+  ],
+  ["Row", "Ligne", "Fila", "Riga", "الصف"],
+  ["Validation", "Validation", "Validación", "Convalida", "التحقق"],
+  [
+    "valid records",
+    "enregistrements valides",
+    "registros válidos",
+    "record validi",
+    "سجلات صالحة"
+  ],
+  [
+    "Stage validated records",
+    "Préparer les données validées",
+    "Preparar registros validados",
+    "Prepara record convalidati",
+    "تجهيز السجلات المتحققة"
+  ],
+  [
+    "Records staged on this device.",
+    "Données préparées sur cet appareil.",
+    "Registros preparados en este dispositivo.",
+    "Record preparati su questo dispositivo.",
+    "تم تجهيز السجلات على هذا الجهاز."
+  ],
+  ["Valid", "Valide", "Válido", "Valido", "صالح"],
+  [
+    "Missing identifier",
+    "Identifiant manquant",
+    "Falta identificador",
+    "Identificativo mancante",
+    "معرّف مفقود"
+  ],
+  [
+    "Duplicate identifier",
+    "Identifiant en double",
+    "Identificador duplicado",
+    "Identificativo duplicato",
+    "معرّف مكرر"
+  ],
+  [
+    "Invalid date",
+    "Date invalide",
+    "Fecha inválida",
+    "Data non valida",
+    "تاريخ غير صالح"
+  ],
+  [
+    "Invalid numeric value",
+    "Valeur numérique invalide",
+    "Valor numérico inválido",
+    "Valore numerico non valido",
+    "قيمة رقمية غير صالحة"
+  ],
+  [
+    "File exceeds 5 MB.",
+    "Le fichier dépasse 5 Mo.",
+    "El archivo supera 5 MB.",
+    "Il file supera 5 MB.",
+    "حجم الملف يتجاوز 5 ميغابايت."
+  ],
+  [
+    "Choose a CSV or XLSX file.",
+    "Choisissez un fichier CSV ou XLSX.",
+    "Elija un archivo CSV o XLSX.",
+    "Scegli un file CSV o XLSX.",
+    "اختر ملف CSV أو XLSX."
+  ],
+  [
+    "Expected a header and three columns.",
+    "Un en-tête et trois colonnes sont requis.",
+    "Se requieren cabecera y tres columnas.",
+    "Servono intestazione e tre colonne.",
+    "يلزم صف عنوان وثلاثة أعمدة."
+  ],
+  [
+    "Maximum 10,000 records.",
+    "Maximum de 10 000 enregistrements.",
+    "Máximo de 10 000 registros.",
+    "Massimo 10 000 record.",
+    "الحد الأقصى 10000 سجل."
+  ],
+  [
+    "Local storage is full.",
+    "Le stockage local est plein.",
+    "El almacenamiento local está lleno.",
+    "Lo spazio locale è pieno.",
+    "التخزين المحلي ممتلئ."
+  ],
+  [
+    "Seven-day occupancy outlook",
+    "Prévisions d’occupation sur sept jours",
+    "Previsión de ocupación a siete días",
+    "Previsione occupazione a sette giorni",
+    "توقعات الإشغال لسبعة أيام"
+  ],
+  [
+    "Observation window",
+    "Fenêtre d’observation",
+    "Ventana de observación",
+    "Finestra osservazione",
+    "نافذة المراقبة"
+  ],
+  [
+    "Lower estimate",
+    "Estimation basse",
+    "Estimación inferior",
+    "Stima inferiore",
+    "التقدير الأدنى"
+  ],
+  [
+    "Upper estimate",
+    "Estimation haute",
+    "Estimación superior",
+    "Stima superiore",
+    "التقدير الأعلى"
+  ],
+  [
+    "Moving average with one historical standard deviation.",
+    "Moyenne mobile avec un écart-type historique.",
+    "Media móvil con una desviación histórica.",
+    "Media mobile con una deviazione storica.",
+    "متوسط متحرك بانحراف معياري تاريخي واحد."
+  ],
+  [
+    "Inspect demand forecasts, uncertainty and upcoming operating risks.",
+    "Analysez les prévisions, l’incertitude et les risques à venir.",
+    "Revise previsiones, incertidumbre y próximos riesgos.",
+    "Esamina previsioni, incertezza e rischi imminenti.",
+    "استعرض التوقعات وعدم اليقين والمخاطر القادمة."
+  ],
+  [
+    "Coordinate arrivals, departures and room availability.",
+    "Coordonnez les arrivées, départs et chambres disponibles.",
+    "Coordine llegadas, salidas y disponibilidad.",
+    "Coordina arrivi, partenze e camere disponibili.",
+    "نسّق الوصول والمغادرة وتوفر الغرف."
+  ],
+  [
+    "Balance cleaning assignments against room release deadlines.",
+    "Équilibrez le nettoyage selon les délais de mise à disposition.",
+    "Equilibre la limpieza según los plazos de entrega.",
+    "Bilancia le pulizie secondo le scadenze di rilascio.",
+    "وازن مهام التنظيف حسب مواعيد تسليم الغرف."
+  ],
+  [
+    "Schedule interventions and monitor equipment downtime.",
+    "Planifiez les interventions et les immobilisations des équipements.",
+    "Programe intervenciones y controle paradas.",
+    "Programma interventi e monitora fermi attrezzature.",
+    "جدول التدخلات وراقب تعطل المعدات."
+  ],
+  [
+    "Align skills, shifts and minimum rest with staffing demand.",
+    "Ajustez compétences, horaires et repos aux besoins de personnel.",
+    "Alinee competencias, turnos y descanso con la demanda.",
+    "Allinea competenze, turni e riposo al fabbisogno.",
+    "وازن المهارات والورديات والراحة مع احتياج الموظفين."
+  ],
+  [
+    "Compare pricing and align demand with available rooms.",
+    "Comparez les tarifs et alignez la demande sur les chambres disponibles.",
+    "Compare tarifas y ajuste demanda a habitaciones disponibles.",
+    "Confronta tariffe e allinea domanda alle camere disponibili.",
+    "قارن الأسعار ووائم الطلب مع الغرف المتاحة."
+  ],
+  [
+    "Plan meal production and quantities for the next service.",
+    "Planifiez les repas et quantités pour le prochain service.",
+    "Planifique producción y cantidades para el próximo servicio.",
+    "Pianifica pasti e quantità per il prossimo servizio.",
+    "خطط لإنتاج الوجبات وكمياتها للخدمة القادمة."
+  ],
+  [
+    "Compare suppliers, deliveries and purchasing costs.",
+    "Comparez les fournisseurs, livraisons et coûts d’achat.",
+    "Compare proveedores, entregas y costes de compra.",
+    "Confronta fornitori, consegne e costi acquisto.",
+    "قارن الموردين والتسليم وتكاليف الشراء."
+  ],
+  [
+    "Monitor building load, water use and tariff exposure.",
+    "Surveillez les consommations du bâtiment et l’exposition tarifaire.",
+    "Controle carga, agua y exposición a tarifas.",
+    "Monitora consumi e esposizione tariffaria.",
+    "راقب أحمال المبنى والمياه والتعرفة."
+  ],
+  [
+    "Planned sales exceed the number of rooms housekeeping can prepare before check-in.",
+    "Les ventes prévues dépassent la capacité de préparation avant l’arrivée des clients.",
+    "Las ventas previstas superan las habitaciones que pisos puede preparar antes del check-in.",
+    "Le vendite previste superano le camere preparabili prima del check-in.",
+    "المبيعات المخططة تتجاوز قدرة التدبير الفندقي على تجهيز الغرف قبل الوصول."
+  ],
+  [
+    "Released rooms must be inspected and guest-ready.",
+    "Les chambres mises à disposition doivent être inspectées et prêtes.",
+    "Las habitaciones entregadas deben estar inspeccionadas y listas.",
+    "Le camere rilasciate devono essere ispezionate e pronte.",
+    "يجب فحص الغرف المتاحة وتجهيزها للضيوف."
+  ],
+  [
+    "Release planned room sales",
+    "Mettre en vente les chambres prévues",
+    "Vender habitaciones previstas",
+    "Rilascia vendite camere previste",
+    "إتاحة مبيعات الغرف المخططة"
+  ],
+  [
+    "Inspect every room before arrival",
+    "Inspecter chaque chambre avant l’arrivée",
+    "Inspeccionar cada habitación antes de llegada",
+    "Ispeziona ogni camera prima dell’arrivo",
+    "فحص كل غرفة قبل الوصول"
+  ],
+  [
+    "Room attendants and inspected rooms",
+    "Personnel des étages et chambres inspectées",
+    "Personal de pisos y habitaciones inspeccionadas",
+    "Addetti ai piani e camere ispezionate",
+    "موظفو التدبير والغرف المفحوصة"
+  ],
+  [
+    "Cool rooms before arrivals",
+    "Refroidir les chambres avant l’arrivée",
+    "Enfriar habitaciones antes de llegadas",
+    "Raffredda camere prima degli arrivi",
+    "تبريد الغرف قبل الوصول"
+  ],
+  [
+    "Complete laundry in the service window",
+    "Terminer la blanchisserie dans le créneau",
+    "Completar lavandería en la ventana de servicio",
+    "Completa lavanderia nella finestra prevista",
+    "إكمال الغسيل خلال الفترة المحددة"
+  ],
+  [
+    "Laundry and HVAC restart coincide with the peak tariff.",
+    "La blanchisserie et le redémarrage CVC coïncident avec la pointe tarifaire.",
+    "Lavandería y climatización coinciden con la tarifa punta.",
+    "Lavanderia e climatizzazione coincidono con tariffa di punta.",
+    "يتزامن الغسيل وتشغيل التكييف مع تعرفة الذروة."
+  ],
+  [
+    "Demand must remain below contracted peak power.",
+    "La puissance doit respecter le seuil contractuel.",
+    "La demanda debe respetar la potencia contratada.",
+    "La domanda deve restare sotto la potenza contrattuale.",
+    "يجب أن يبقى الطلب دون حد القدرة المتعاقد عليه."
+  ],
+  [
+    "Chillers and laundry equipment",
+    "Groupes froids et équipements de blanchisserie",
+    "Enfriadoras y equipos de lavandería",
+    "Refrigeratori e attrezzature lavanderia",
+    "المبرّدات ومعدات الغسيل"
+  ],
+  [
+    "Reduce guest waiting time",
+    "Réduire l’attente des clients",
+    "Reducir espera de huéspedes",
+    "Riduci attesa ospiti",
+    "تقليل انتظار الضيوف"
+  ],
+  [
+    "Respect weekly labor limits",
+    "Respecter les limites de travail hebdomadaires",
+    "Respetar límites de trabajo semanales",
+    "Rispetta limiti di lavoro settimanali",
+    "احترام حدود العمل الأسبوعية"
+  ],
+  [
+    "The planned arrival wave exceeds the published reception roster.",
+    "Les arrivées prévues dépassent la capacité du planning de réception.",
+    "Las llegadas previstas superan el cuadrante de recepción.",
+    "Gli arrivi previsti superano il piano del ricevimento.",
+    "موجة الوصول المتوقعة تتجاوز تغطية موظفي الاستقبال."
+  ],
+  [
+    "Coverage and minimum rest must both be maintained.",
+    "La couverture et le repos minimum doivent être respectés.",
+    "Deben mantenerse cobertura y descanso mínimo.",
+    "Devono essere mantenuti copertura e riposo minimo.",
+    "يجب ضمان التغطية والحد الأدنى للراحة."
+  ],
+  [
+    "Qualified reception employees",
+    "Personnel de réception qualifié",
+    "Empleados cualificados de recepción",
+    "Addetti qualificati ricevimento",
+    "موظفو الاستقبال المؤهلون"
+  ],
+  [
+    "Incremental benefits and costs are estimates against the unchanged plan.",
+    "Les gains et coûts additionnels sont estimés par rapport au plan initial.",
+    "Los beneficios y costes adicionales se estiman respecto al plan original.",
+    "Benefici e costi incrementali sono stimati rispetto al piano originale.",
+    "الأرباح والتكاليف الإضافية مقدّرة مقارنة بالخطة الأصلية."
+  ],
+  [
+    "Net financial impact and service quality",
+    "Impact financier net et qualité de service",
+    "Impacto financiero neto y calidad",
+    "Impatto finanziario netto e qualità",
+    "الأثر المالي الصافي وجودة الخدمة"
+  ],
+  [
+    "Linear Programming",
+    "Programmation linéaire",
+    "Programación lineal",
+    "Programmazione lineare",
+    "البرمجة الخطية"
+  ],
+  [
+    "Multi-Objective",
+    "Multiobjectif",
+    "Multiobjetivo",
+    "Multiobiettivo",
+    "متعدد الأهداف"
+  ],
+  ["Robust", "Robuste", "Robusta", "Robusta", "متين"],
+  ["Stochastic", "Stochastique", "Estocástica", "Stocastica", "عشوائي"],
+  [
+    "HVAC controls",
+    "Régulation CVC",
+    "Controles climatización",
+    "Controlli climatizzazione",
+    "التحكم في التكييف"
+  ],
+  [
+    "Laundry equipment",
+    "Équipement de blanchisserie",
+    "Equipo de lavandería",
+    "Attrezzatura lavanderia",
+    "معدات المغسلة"
+  ],
+  [
+    "Operational records",
+    "Registres opérationnels",
+    "Registros operativos",
+    "Registri operativi",
+    "السجلات التشغيلية"
+  ],
+  [
+    "Hotel 3D",
+    "Hôtel en 3D",
+    "Hotel en 3D",
+    "Hotel in 3D",
+    "الفندق ثلاثي الأبعاد"
+  ],
+  [
+    "Interactive 3D hotel",
+    "Hôtel 3D interactif",
+    "Hotel 3D interactivo",
+    "Hotel 3D interattivo",
+    "فندق تفاعلي ثلاثي الأبعاد"
+  ],
+  [
+    "Visualization mode",
+    "Mode de visualisation",
+    "Modo de visualización",
+    "Modalità visualizzazione",
+    "وضع العرض"
+  ],
+  [
+    "Visible flow",
+    "Flux affiché",
+    "Flujo visible",
+    "Flusso visibile",
+    "التدفق المعروض"
+  ],
+  [
+    "Guest flow",
+    "Flux des clients",
+    "Flujo de huéspedes",
+    "Flusso ospiti",
+    "تدفق الضيوف"
+  ],
+  [
+    "Housekeeping flow",
+    "Flux du service des étages",
+    "Flujo de pisos",
+    "Flusso servizio ai piani",
+    "تدفق التدبير الفندقي"
+  ],
+  [
+    "Energy flow",
+    "Flux énergétique",
+    "Flujo energético",
+    "Flusso energetico",
+    "تدفق الطاقة"
+  ],
+  [
+    "No flow",
+    "Masquer les flux",
+    "Ocultar flujos",
+    "Nascondi flussi",
+    "إخفاء التدفقات"
+  ],
+  [
+    "Separate floors",
+    "Séparer les étages",
+    "Separar plantas",
+    "Separa piani",
+    "فصل الطوابق"
+  ],
+  [
+    "Select floor",
+    "Sélectionner l’étage",
+    "Seleccionar planta",
+    "Seleziona piano",
+    "اختيار الطابق"
+  ],
+  [
+    "Reset 3D view",
+    "Réinitialiser la vue 3D",
+    "Restablecer vista 3D",
+    "Ripristina vista 3D",
+    "إعادة ضبط العرض"
+  ],
+  ["Reset view", "Réinitialiser", "Restablecer", "Ripristina", "إعادة الضبط"],
+  ["Zoom in", "Zoom avant", "Acercar", "Ingrandisci", "تكبير"],
+  ["Zoom out", "Zoom arrière", "Alejar", "Riduci", "تصغير"],
+  [
+    "3D model ready",
+    "Modèle 3D prêt",
+    "Modelo 3D listo",
+    "Modello 3D pronto",
+    "النموذج ثلاثي الأبعاد جاهز"
+  ],
+  [
+    "Loading 3D model",
+    "Chargement du modèle 3D",
+    "Cargando modelo 3D",
+    "Caricamento modello 3D",
+    "تحميل النموذج ثلاثي الأبعاد"
+  ],
+  [
+    "3D unavailable",
+    "3D indisponible",
+    "3D no disponible",
+    "3D non disponibile",
+    "العرض ثلاثي الأبعاد غير متاح"
+  ],
+  [
+    "3D rendering is unavailable. The floor plan and room controls remain available below.",
+    "Le rendu 3D est indisponible. Le plan et les commandes des chambres sont accessibles ci-dessous.",
+    "El renderizado 3D no está disponible. El plano y los controles de habitaciones están disponibles debajo.",
+    "Rendering 3D non disponibile. Pianta e controlli camere sono disponibili sotto.",
+    "العرض ثلاثي الأبعاد غير متاح. مخطط الطابق وأدوات الغرف متاحة أدناه."
+  ],
+  [
+    "Drag to orbit · scroll to zoom · select a room",
+    "Glisser pour tourner · défiler pour zoomer · sélectionner une chambre",
+    "Arrastrar para girar · desplazar para acercar · seleccionar habitación",
+    "Trascina per ruotare · scorri per zoom · seleziona una camera",
+    "اسحب للدوران · مرّر للتكبير · اختر غرفة"
+  ],
+  [
+    "Conceptual hotel geometry · room states from the demo inventory",
+    "Géométrie hôtelière illustrative · états issus de l’inventaire démo",
+    "Geometría hotelera conceptual · estados del inventario demo",
+    "Geometria alberghiera concettuale · stati dall’inventario demo",
+    "تصميم فندقي توضيحي · حالات من المخزون التجريبي"
+  ],
+  [
+    "Decision impact flow",
+    "Flux d’impact décisionnel",
+    "Flujo de impacto de decisiones",
+    "Flusso impatto decisionale",
+    "تدفق أثر القرار"
+  ],
+  [
+    "Follow the resource constraint through to its financial result.",
+    "Suivez la contrainte de ressource jusqu’à son résultat financier.",
+    "Siga la restricción de recursos hasta su resultado financiero.",
+    "Segui il vincolo di risorse fino al risultato finanziario.",
+    "تتبّع قيد الموارد حتى نتيجته المالية."
+  ],
+  [
+    "Simulated resolution",
+    "Résolution simulée",
+    "Resolución simulada",
+    "Risoluzione simulata",
+    "حل مُحاكى"
+  ],
+  [
+    "Preview resolution",
+    "Simuler la résolution",
+    "Simular resolución",
+    "Simula risoluzione",
+    "محاكاة الحل"
+  ],
+  [
+    "Pause flow",
+    "Mettre le flux en pause",
+    "Pausar flujo",
+    "Pausa flusso",
+    "إيقاف التدفق"
+  ],
+  [
+    "Play flow",
+    "Animer le flux",
+    "Animar flujo",
+    "Anima flusso",
+    "تشغيل التدفق"
+  ],
+  [
+    "Operational decision chain",
+    "Chaîne de décision opérationnelle",
+    "Cadena de decisiones operativas",
+    "Catena decisionale operativa",
+    "سلسلة القرار التشغيلي"
+  ],
+  [
+    "Operational demand",
+    "Besoin opérationnel",
+    "Demanda operativa",
+    "Domanda operativa",
+    "الطلب التشغيلي"
+  ],
+  [
+    "Available capacity",
+    "Capacité disponible",
+    "Capacidad disponible",
+    "Capacità disponibile",
+    "القدرة المتاحة"
+  ],
+  [
+    "Estimated contribution",
+    "Contribution estimée",
+    "Contribución estimada",
+    "Contributo stimato",
+    "المساهمة المقدّرة"
+  ],
+  [
+    "Open related workspace",
+    "Ouvrir l’espace associé",
+    "Abrir espacio relacionado",
+    "Apri spazio collegato",
+    "فتح مساحة العمل المرتبطة"
+  ],
+  [
+    "Alternative resolution",
+    "Solution alternative",
+    "Resolución alternativa",
+    "Risoluzione alternativa",
+    "الحل البديل"
+  ],
+  [
+    "Decision status",
+    "Statut de décision",
+    "Estado de decisión",
+    "Stato decisione",
+    "حالة القرار"
+  ],
+  [
+    "Preview uses the selected recommendation and its stated assumptions.",
+    "La simulation utilise la recommandation sélectionnée et ses hypothèses.",
+    "La simulación usa la recomendación seleccionada y sus supuestos.",
+    "La simulazione usa la raccomandazione selezionata e le sue ipotesi.",
+    "تستخدم المعاينة التوصية المحددة وافتراضاتها."
+  ],
+  [
+    "Review recommendation",
+    "Examiner la recommandation",
+    "Revisar recomendación",
+    "Esamina raccomandazione",
+    "مراجعة التوصية"
+  ],
+  [
+    "The department objective creates the required resource demand.",
+    "L’objectif du service définit le besoin en ressources.",
+    "El objetivo del departamento determina la demanda de recursos.",
+    "L’obiettivo del reparto determina la domanda di risorse.",
+    "يحدد هدف القسم الطلب على الموارد."
+  ],
+  [
+    "Available staff and equipment determine the feasible service capacity.",
+    "Le personnel et les équipements disponibles définissent la capacité réalisable.",
+    "El personal y equipo disponibles determinan la capacidad viable.",
+    "Personale e attrezzature disponibili determinano la capacità ammissibile.",
+    "يحدد الموظفون والمعدات المتاحون قدرة الخدمة الممكنة."
+  ],
+  [
+    "The difference identifies the constraint that needs a management decision.",
+    "L’écart identifie la contrainte nécessitant un arbitrage.",
+    "La diferencia identifica la restricción que requiere una decisión.",
+    "La differenza identifica il vincolo che richiede una decisione.",
+    "يحدد الفرق القيد الذي يتطلب قراراً إدارياً."
+  ],
+  [
+    "Additional resources or staged delivery recover the missing capacity.",
+    "Les renforts ou la livraison échelonnée compensent la capacité manquante.",
+    "Los refuerzos o entregas escalonadas recuperan la capacidad faltante.",
+    "Risorse aggiuntive o consegne scaglionate recuperano la capacità mancante.",
+    "تعوّض الموارد الإضافية أو التسليم المتدرج القدرة الناقصة."
+  ],
+  [
+    "Expected benefit minus additional cost gives the estimated net contribution.",
+    "Le gain attendu diminué du coût additionnel donne la contribution nette estimée.",
+    "El beneficio esperado menos el coste adicional da la contribución neta estimada.",
+    "Il beneficio previsto meno il costo aggiuntivo dà il contributo netto stimato.",
+    "يعطي العائد المتوقع ناقص التكلفة الإضافية المساهمة الصافية المقدّرة."
+  ],
+  ["Conflict", "Conflit", "Conflicto", "Conflitto", "التعارض"],
+  [
+    "Viewing angle",
+    "Angle de vue",
+    "Ángulo de vista",
+    "Angolo di vista",
+    "زاوية العرض"
+  ],
+  [
+    "Lightweight 3D view",
+    "Vue 3D légère",
+    "Vista 3D ligera",
+    "Vista 3D leggera",
+    "عرض ثلاثي الأبعاد خفيف"
+  ],
+  [
+    "Select a room to inspect its state",
+    "Sélectionnez une chambre pour examiner son état",
+    "Seleccione una habitación para inspeccionar su estado",
+    "Seleziona una camera per esaminarne lo stato",
+    "اختر غرفة لفحص حالتها"
+  ],
+  [
+    "Incident analysis",
+    "Analyse des problèmes",
+    "Análisis de problemas",
+    "Analisi problemi",
+    "تحليل المشكلات"
+  ],
+  [
+    "Decision board",
+    "Tableau des décisions",
+    "Tablero de decisiones",
+    "Bacheca decisioni",
+    "لوحة القرارات"
+  ],
+  [
+    "Problem investigation",
+    "Analyse du problème",
+    "Investigación del problema",
+    "Indagine sul problema",
+    "تحليل المشكلة"
+  ],
+  ["Problem", "Problème", "Problema", "Problema", "المشكلة"],
+  [
+    "Affected area in 3D",
+    "Zone concernée en 3D",
+    "Zona afectada en 3D",
+    "Area coinvolta in 3D",
+    "المنطقة المتأثرة ثلاثية الأبعاد"
+  ],
+  [
+    "Illustrative affected area",
+    "Zone concernée illustrative",
+    "Zona afectada ilustrativa",
+    "Area coinvolta illustrativa",
+    "منطقة متأثرة توضيحية"
+  ],
+  [
+    "Affected rooms",
+    "Chambres concernées",
+    "Habitaciones afectadas",
+    "Camere coinvolte",
+    "الغرف المتأثرة"
+  ],
+  [
+    "Recovered in preview",
+    "Récupérées dans la simulation",
+    "Recuperadas en simulación",
+    "Recuperate nella simulazione",
+    "المستعادة في المحاكاة"
+  ],
+  [
+    "Selected room",
+    "Chambre sélectionnée",
+    "Habitación seleccionada",
+    "Camera selezionata",
+    "الغرفة المختارة"
+  ],
+  [
+    "Inspect room",
+    "Examiner la chambre",
+    "Inspeccionar habitación",
+    "Esamina camera",
+    "فحص الغرفة"
+  ],
+  [
+    "Inspect affected room",
+    "Examiner la chambre concernée",
+    "Inspeccionar habitación afectada",
+    "Esamina camera coinvolta",
+    "فحص الغرفة المتأثرة"
+  ],
+  ["Affected", "Concernée", "Afectada", "Coinvolta", "متأثرة"],
+  [
+    "Cause and evidence",
+    "Cause et éléments observés",
+    "Causa y evidencia",
+    "Causa ed evidenze",
+    "السبب والأدلة"
+  ],
+  [
+    "Demo rule evaluation",
+    "Évaluation de la règle démo",
+    "Evaluación de regla demo",
+    "Valutazione regola demo",
+    "تقييم القاعدة التجريبية"
+  ],
+  ["Evidence", "Élément observé", "Evidencia", "Evidenza", "الدليل"],
+  ["Value", "Valeur", "Valor", "Valore", "القيمة"],
+  [
+    "Constraint evaluation",
+    "Évaluation de la contrainte",
+    "Evaluación de restricción",
+    "Valutazione vincolo",
+    "تقييم القيد"
+  ],
+  [
+    "Constraint violation",
+    "Contrainte non respectée",
+    "Restricción incumplida",
+    "Violazione vincolo",
+    "انتهاك القيد"
+  ],
+  [
+    "Consequences without intervention",
+    "Conséquences sans intervention",
+    "Consecuencias sin intervención",
+    "Conseguenze senza intervento",
+    "النتائج دون تدخل"
+  ],
+  [
+    "Uncovered units",
+    "Unités non couvertes",
+    "Unidades sin cubrir",
+    "Unità scoperte",
+    "الوحدات غير المغطاة"
+  ],
+  [
+    "Potential benefit at stake",
+    "Gain potentiel en jeu",
+    "Beneficio potencial en juego",
+    "Beneficio potenziale a rischio",
+    "العائد المحتمل المعرض للخطر"
+  ],
+  [
+    "Compare solutions and outcomes",
+    "Comparer les solutions et leurs effets",
+    "Comparar soluciones y resultados",
+    "Confronta soluzioni e risultati",
+    "مقارنة الحلول والنتائج"
+  ],
+  [
+    "Select a solution to inspect its action plan and projected result.",
+    "Sélectionnez une solution pour examiner son plan d’action et son résultat attendu.",
+    "Seleccione una solución para consultar su plan y resultado previsto.",
+    "Seleziona una soluzione per esaminarne piano e risultato previsto.",
+    "اختر حلاً لعرض خطة العمل والنتيجة المتوقعة."
+  ],
+  [
+    "Action plan",
+    "Plan d’action",
+    "Plan de acción",
+    "Piano d’azione",
+    "خطة العمل"
+  ],
+  [
+    "Preview only",
+    "Simulation uniquement",
+    "Solo simulación",
+    "Solo simulazione",
+    "محاكاة فقط"
+  ],
+  [
+    "Estimated plan duration",
+    "Durée estimée du plan",
+    "Duración estimada del plan",
+    "Durata stimata piano",
+    "المدة التقديرية للخطة"
+  ],
+  ["minutes", "minutes", "minutos", "minuti", "دقائق"],
+  [
+    "minutes estimated",
+    "minutes estimées",
+    "minutos estimados",
+    "minuti stimati",
+    "دقائق تقديرية"
+  ],
+  [
+    "Reset preview",
+    "Réinitialiser la simulation",
+    "Restablecer simulación",
+    "Ripristina simulazione",
+    "إعادة ضبط المحاكاة"
+  ],
+  [
+    "Preview step",
+    "Simuler l’étape",
+    "Simular paso",
+    "Simula fase",
+    "محاكاة الخطوة"
+  ],
+  [
+    "Approval prerequisite",
+    "Approbation préalable",
+    "Aprobación previa",
+    "Approvazione preliminare",
+    "موافقة مسبقة"
+  ],
+  [
+    "Resources allocated in preview",
+    "Ressources affectées dans la simulation",
+    "Recursos asignados en simulación",
+    "Risorse assegnate nella simulazione",
+    "موارد مخصصة في المحاكاة"
+  ],
+  [
+    "Projected outcome available",
+    "Résultat prévisionnel disponible",
+    "Resultado previsto disponible",
+    "Risultato previsto disponibile",
+    "النتيجة المتوقعة متاحة"
+  ],
+  [
+    "Previewing a step changes the model only. Execution requires an approved operational workflow.",
+    "La simulation d’une étape modifie le modèle. Son exécution nécessite un processus opérationnel approuvé.",
+    "La simulación modifica el modelo. La ejecución requiere un flujo operativo aprobado.",
+    "La simulazione modifica il modello. L’esecuzione richiede un processo operativo approvato.",
+    "تعدل محاكاة الخطوة النموذج. يتطلب التنفيذ مسار عمل تشغيلياً معتمداً."
+  ],
+  [
+    "Projected result",
+    "Résultat attendu",
+    "Resultado previsto",
+    "Risultato previsto",
+    "النتيجة المتوقعة"
+  ],
+  [
+    "Remaining gap",
+    "Déficit restant",
+    "Déficit restante",
+    "Divario residuo",
+    "العجز المتبقي"
+  ],
+  [
+    "Selected preview",
+    "Simulation sélectionnée",
+    "Simulación seleccionada",
+    "Simulazione selezionata",
+    "المحاكاة المختارة"
+  ],
+  [
+    "Original plan",
+    "Plan initial",
+    "Plan original",
+    "Piano originale",
+    "الخطة الأصلية"
+  ],
+  [
+    "Constraint feasibility",
+    "Respect de la contrainte",
+    "Viabilidad de restricción",
+    "Ammissibilità vincolo",
+    "استيفاء القيد"
+  ],
+  [
+    "Action plan progress",
+    "Avancement du plan d’action",
+    "Progreso del plan de acción",
+    "Avanzamento piano d’azione",
+    "تقدم خطة العمل"
+  ],
+  [
+    "Estimated results require operational verification.",
+    "Les résultats estimés nécessitent une vérification opérationnelle.",
+    "Los resultados estimados requieren verificación operativa.",
+    "I risultati stimati richiedono verifica operativa.",
+    "تتطلب النتائج المقدرة تحققاً تشغيلياً."
+  ],
+  [
+    "Review for approval",
+    "Soumettre à l’approbation",
+    "Revisar para aprobación",
+    "Esamina per approvazione",
+    "المراجعة للموافقة"
+  ],
+  [
+    "Demo analysis and illustrative room allocation. Real causes and outcomes require connected source data and verification.",
+    "Analyse de démonstration et affectation illustrative des chambres. Les causes et résultats réels nécessitent des données connectées et une vérification.",
+    "Análisis demo y asignación ilustrativa. Las causas y resultados reales requieren datos conectados y verificación.",
+    "Analisi demo e assegnazione illustrativa. Cause e risultati reali richiedono dati collegati e verifica.",
+    "تحليل تجريبي وتوزيع توضيحي للغرف. تتطلب الأسباب والنتائج الفعلية بيانات مصادر متصلة والتحقق منها."
+  ],
+  [
+    "Arrival room allocation",
+    "Affectation des chambres d’arrivée",
+    "Asignación de habitaciones de llegada",
+    "Assegnazione camere arrivi",
+    "تخصيص غرف الوصول"
+  ],
+  [
+    "Laundry and HVAC zones",
+    "Zones de blanchisserie et CVC",
+    "Zonas de lavandería y climatización",
+    "Zone lavanderia e climatizzazione",
+    "مناطق المغسلة والتكييف"
+  ],
+  [
+    "Reception and arrival lobby",
+    "Réception et hall d’arrivée",
+    "Recepción y vestíbulo",
+    "Ricevimento e atrio arrivi",
+    "الاستقبال وبهو الوصول"
+  ],
+  [
+    "Problems and solutions",
+    "Problèmes et solutions",
+    "Problemas y soluciones",
+    "Problemi e soluzioni",
+    "المشكلات والحلول"
+  ],
+  [
+    "Investigate in 3D",
+    "Analyser en 3D",
+    "Investigar en 3D",
+    "Analizza in 3D",
+    "التحليل ثلاثي الأبعاد"
+  ],
+  [
+    "Investigate room allocation",
+    "Analyser l’affectation des chambres",
+    "Investigar asignación de habitaciones",
+    "Analizza assegnazione camere",
+    "تحليل تخصيص الغرف"
+  ],
+  [
+    "Guests may wait for room release.",
+    "Les clients peuvent attendre la mise à disposition des chambres.",
+    "Los huéspedes pueden esperar la entrega de habitaciones.",
+    "Gli ospiti possono attendere il rilascio delle camere.",
+    "قد ينتظر الضيوف تجهيز الغرف."
+  ],
+  [
+    "The arrival wave exceeds the inspection capacity.",
+    "La vague d’arrivées dépasse la capacité d’inspection.",
+    "Las llegadas superan la capacidad de inspección.",
+    "Gli arrivi superano la capacità di ispezione.",
+    "تتجاوز موجة الوصول قدرة الفحص."
+  ],
+  [
+    "Revenue can be lost if the room inventory is restricted.",
+    "Des revenus peuvent être perdus si l’inventaire disponible est limité.",
+    "Puede perderse ingreso si se restringe el inventario.",
+    "Si possono perdere ricavi limitando l’inventario.",
+    "قد تُفقد إيرادات عند تقييد الغرف المتاحة."
+  ],
+  [
+    "Laundry and HVAC compete for peak power.",
+    "La blanchisserie et le CVC se partagent la puissance de pointe.",
+    "Lavandería y climatización compiten por potencia punta.",
+    "Lavanderia e climatizzazione competono per potenza di picco.",
+    "تتنافس المغسلة والتكييف على قدرة الذروة."
+  ],
+  [
+    "The contracted demand limit may be exceeded.",
+    "La limite de puissance contractuelle peut être dépassée.",
+    "Puede superarse la potencia contratada.",
+    "Si può superare la potenza contrattuale.",
+    "قد يُتجاوز حد القدرة المتعاقد عليه."
+  ],
+  [
+    "Changing the restart window can affect service readiness.",
+    "Le changement d’horaire de redémarrage peut affecter la disponibilité du service.",
+    "Cambiar el arranque puede afectar la preparación del servicio.",
+    "Cambiare il riavvio può influire sulla disponibilità del servizio.",
+    "قد يؤثر تغيير وقت التشغيل على جاهزية الخدمة."
+  ],
+  [
+    "Guest waiting time can increase.",
+    "L’attente des clients peut augmenter.",
+    "La espera puede aumentar.",
+    "L’attesa degli ospiti può aumentare.",
+    "قد يزداد انتظار الضيوف."
+  ],
+  [
+    "Unplanned overtime can raise labor cost.",
+    "Les heures supplémentaires imprévues peuvent accroître le coût du personnel.",
+    "Las horas extra imprevistas pueden elevar costes.",
+    "Gli straordinari imprevisti possono aumentare i costi.",
+    "قد ترفع الساعات الإضافية غير المخططة التكلفة."
+  ],
+  [
+    "Shift changes require skills and rest checks.",
+    "Les changements d’horaires nécessitent de vérifier les compétences et le repos.",
+    "Los cambios de turno requieren verificar competencias y descanso.",
+    "I cambi turno richiedono verifica di competenze e riposo.",
+    "تتطلب تغييرات الورديات التحقق من المهارات والراحة."
+  ],
+  [
+    "Approve staggered arrivals",
+    "Approuver les arrivées échelonnées",
+    "Aprobar llegadas escalonadas",
+    "Approva arrivi scaglionati",
+    "اعتماد الوصول المتدرج"
+  ],
+  [
+    "Schedule room release batches",
+    "Planifier les lots de chambres",
+    "Programar lotes de habitaciones",
+    "Programma lotti di camere",
+    "جدولة دفعات تسليم الغرف"
+  ],
+  [
+    "Inspect and notify reception",
+    "Inspecter et informer la réception",
+    "Inspeccionar e informar recepción",
+    "Ispeziona e avvisa ricevimento",
+    "الفحص وإبلاغ الاستقبال"
+  ],
+  [
+    "Authorize agency coverage",
+    "Autoriser le renfort externe",
+    "Autorizar refuerzo externo",
+    "Autorizza rinforzo esterno",
+    "اعتماد الدعم الخارجي"
+  ],
+  [
+    "Assign a qualified team",
+    "Affecter une équipe qualifiée",
+    "Asignar equipo cualificado",
+    "Assegna squadra qualificata",
+    "تعيين فريق مؤهل"
+  ],
+  [
+    "Inspect and release capacity",
+    "Inspecter et libérer la capacité",
+    "Inspeccionar y liberar capacidad",
+    "Ispeziona e rilascia capacità",
+    "الفحص وإتاحة القدرة"
+  ],
+  [
+    "Retain the published roster",
+    "Conserver le planning publié",
+    "Mantener cuadrante publicado",
+    "Mantieni piano turni pubblicato",
+    "الإبقاء على جدول الورديات"
+  ],
+  [
+    "Monitor the arrival queue",
+    "Surveiller la file d’arrivée",
+    "Supervisar la cola de llegada",
+    "Monitora coda arrivi",
+    "متابعة طابور الوصول"
+  ],
+  [
+    "Escalate the capacity breach",
+    "Signaler le dépassement de capacité",
+    "Escalar déficit de capacidad",
+    "Segnala deficit capacità",
+    "تصعيد عجز القدرة"
+  ],
+  [
+    "Approve a revised laundry window",
+    "Approuver le nouveau créneau de blanchisserie",
+    "Aprobar nueva ventana de lavandería",
+    "Approva nuova finestra lavanderia",
+    "اعتماد وقت الغسيل المعدل"
+  ],
+  [
+    "Reschedule laundry cycles",
+    "Replanifier les cycles de blanchisserie",
+    "Reprogramar ciclos de lavandería",
+    "Riprogramma cicli lavanderia",
+    "إعادة جدولة الغسيل"
+  ],
+  [
+    "Check the projected peak",
+    "Vérifier la pointe prévue",
+    "Verificar pico previsto",
+    "Verifica picco previsto",
+    "التحقق من الذروة المتوقعة"
+  ],
+  [
+    "Approve staged HVAC restart",
+    "Approuver le redémarrage CVC échelonné",
+    "Aprobar arranque escalonado",
+    "Approva riavvio scaglionato",
+    "اعتماد تشغيل التكييف المتدرج"
+  ],
+  [
+    "Restart by operational zone",
+    "Redémarrer par zone opérationnelle",
+    "Reiniciar por zona operativa",
+    "Riavvia per zona operativa",
+    "إعادة التشغيل حسب المنطقة"
+  ],
+  [
+    "Check comfort and peak demand",
+    "Vérifier le confort et la puissance",
+    "Verificar confort y demanda punta",
+    "Verifica comfort e picco",
+    "التحقق من الراحة والطلب"
+  ],
+  [
+    "Validate skills and rest coverage",
+    "Valider les compétences et le repos",
+    "Validar competencias y descanso",
+    "Valida competenze e riposo",
+    "التحقق من المهارات والراحة"
+  ],
+  [
+    "Publish approved arrival coverage",
+    "Publier la couverture d’accueil approuvée",
+    "Publicar cobertura aprobada",
+    "Pubblica copertura approvata",
+    "نشر تغطية الوصول المعتمدة"
+  ],
+  [
+    "Authorize the agency budget",
+    "Autoriser le budget du prestataire",
+    "Autorizar presupuesto de agencia",
+    "Autorizza budget agenzia",
+    "اعتماد ميزانية الجهة الخارجية"
+  ],
+  [
+    "Verify temporary staff qualifications",
+    "Vérifier les qualifications des renforts",
+    "Verificar cualificación temporal",
+    "Verifica qualifiche temporanei",
+    "التحقق من مؤهلات الطاقم المؤقت"
+  ],
+  [
+    "Deploy arrival support",
+    "Déployer le renfort d’accueil",
+    "Desplegar apoyo a llegadas",
+    "Distribuisci supporto arrivi",
+    "توزيع دعم الوصول"
+  ],
+  [
+    "Agree phased arrivals and obtain executive approval.",
+    "Convenir des arrivées par vagues et obtenir l’approbation de la direction.",
+    "Acordar llegadas por fases y obtener aprobación directiva.",
+    "Concordare arrivi per fasi e ottenere approvazione direzionale.",
+    "الاتفاق على وصول مرحلي والحصول على موافقة الإدارة."
+  ],
+  [
+    "Assign attendants and prioritize the rooms needed for the arrival wave.",
+    "Affecter les employés d’étage et prioriser les chambres de la vague d’arrivée.",
+    "Asignar personal y priorizar habitaciones de la próxima llegada.",
+    "Assegnare addetti e priorità alle camere dell’ondata di arrivi.",
+    "تعيين موظفي التدبير وإعطاء الأولوية لغرف دفعة الوصول."
+  ],
+  [
+    "Inspect prepared rooms, release approved inventory and update arrival communications.",
+    "Inspecter les chambres préparées, libérer l’inventaire approuvé et informer les arrivants.",
+    "Inspeccionar habitaciones, liberar inventario aprobado e informar a huéspedes.",
+    "Ispezionare camere, rilasciare inventario approvato e aggiornare gli arrivi.",
+    "فحص الغرف الجاهزة وإتاحة المخزون المعتمد وتحديث إشعارات الوصول."
+  ],
+  [
+    "Review the agency quote and approve the additional staffing budget.",
+    "Examiner le devis du prestataire et approuver le budget de renfort.",
+    "Revisar presupuesto y aprobar coste de personal adicional.",
+    "Esaminare preventivo e approvare budget personale aggiuntivo.",
+    "مراجعة العرض واعتماد ميزانية الموظفين الإضافيين."
+  ],
+  [
+    "Confirm availability, assign the cleaning workload and brief the agency supervisor.",
+    "Confirmer les disponibilités, répartir le nettoyage et informer le superviseur externe.",
+    "Confirmar disponibilidad, asignar limpieza e informar al supervisor.",
+    "Confermare disponibilità, assegnare pulizie e informare il supervisore.",
+    "تأكيد التوفر وتوزيع مهام التنظيف وإحاطة المشرف الخارجي."
+  ],
+  [
+    "Confirm the inspection checklist before releasing the additional rooms.",
+    "Confirmer la liste de contrôle avant de libérer les chambres supplémentaires.",
+    "Confirmar lista de inspección antes de liberar habitaciones adicionales.",
+    "Confermare la verifica prima di rilasciare camere aggiuntive.",
+    "تأكيد قائمة الفحص قبل إتاحة الغرف الإضافية."
+  ],
+  [
+    "Keep the original staffing plan while the capacity deficit remains unresolved.",
+    "Maintenir les effectifs initiaux tant que le déficit reste non résolu.",
+    "Mantener plantilla original mientras persista el déficit.",
+    "Mantenere piano personale originale finché persiste il deficit.",
+    "الإبقاء على الخطة الأصلية مع استمرار عجز القدرة."
+  ],
+  [
+    "Track waiting guests and communicate the expected delay.",
+    "Suivre les clients en attente et communiquer le délai prévu.",
+    "Seguir huéspedes en espera y comunicar la demora.",
+    "Monitorare ospiti in attesa e comunicare il ritardo.",
+    "متابعة الضيوف المنتظرين وإبلاغهم بالتأخير المتوقع."
+  ],
+  [
+    "Review the remaining deficit and request a feasible alternative.",
+    "Examiner le déficit restant et demander une alternative réalisable.",
+    "Revisar déficit restante y solicitar alternativa factible.",
+    "Esaminare deficit residuo e richiedere alternativa ammissibile.",
+    "مراجعة العجز المتبقي وطلب بديل قابل للتنفيذ."
+  ],
+  [
+    "Approve the proposed operating window and check the service deadline.",
+    "Approuver le créneau proposé et vérifier l’échéance de service.",
+    "Aprobar ventana propuesta y verificar plazo de servicio.",
+    "Approvare finestra proposta e verificare scadenza servizio.",
+    "اعتماد فترة التشغيل المقترحة والتحقق من موعد الخدمة."
+  ],
+  [
+    "Move overlapping cycles away from the planned HVAC restart.",
+    "Décaler les cycles qui coïncident avec le redémarrage CVC prévu.",
+    "Desplazar ciclos que coincidan con el arranque previsto.",
+    "Spostare cicli sovrapposti al riavvio previsto.",
+    "نقل دورات الغسيل المتزامنة مع تشغيل التكييف."
+  ],
+  [
+    "Compare the revised load with the contracted peak and verify service readiness.",
+    "Comparer la charge révisée à la puissance contractuelle et vérifier la disponibilité.",
+    "Comparar carga revisada con potencia contratada y verificar servicio.",
+    "Confrontare carico rivisto con picco contrattuale e verificare servizio.",
+    "مقارنة الحمل المعدل بالذروة المتعاقد عليها والتحقق من الجاهزية."
+  ],
+  [
+    "Review comfort requirements and authorize the revised restart sequence.",
+    "Examiner les exigences de confort et autoriser la séquence révisée.",
+    "Revisar requisitos de confort y autorizar nueva secuencia.",
+    "Esaminare requisiti comfort e autorizzare nuova sequenza.",
+    "مراجعة متطلبات الراحة واعتماد تسلسل التشغيل المعدل."
+  ],
+  [
+    "Apply the approved sequence while monitoring the affected guest zones.",
+    "Appliquer la séquence approuvée en surveillant les zones clients concernées.",
+    "Aplicar secuencia aprobada y supervisar zonas afectadas.",
+    "Applicare sequenza approvata e monitorare zone ospiti.",
+    "تطبيق التسلسل المعتمد مع مراقبة مناطق الضيوف المتأثرة."
+  ],
+  [
+    "Review load and comfort measurements before closing the intervention.",
+    "Examiner les mesures de charge et de confort avant de clôturer l’intervention.",
+    "Revisar mediciones de carga y confort antes de cerrar intervención.",
+    "Esaminare misure di carico e comfort prima di chiudere intervento.",
+    "مراجعة قياسات الحمل والراحة قبل إغلاق التدخل."
+  ],
+  [
+    "Check employee qualifications, availability and minimum rest before approving changes.",
+    "Vérifier les qualifications, disponibilités et repos minimum avant approbation.",
+    "Verificar cualificación, disponibilidad y descanso antes de aprobar.",
+    "Verificare qualifiche, disponibilità e riposo prima di approvare.",
+    "التحقق من المؤهلات والتوفر والراحة قبل اعتماد التغييرات."
+  ],
+  [
+    "Coordinate the agreed shift exchange with the affected employees.",
+    "Coordonner la permutation convenue avec les employés concernés.",
+    "Coordinar intercambio acordado con empleados afectados.",
+    "Coordinare lo scambio concordato con i dipendenti coinvolti.",
+    "تنسيق تبادل الورديات المتفق عليه مع الموظفين المعنيين."
+  ],
+  [
+    "Brief the front desk and confirm coverage during the arrival wave.",
+    "Informer la réception et confirmer la couverture de la vague d’arrivée.",
+    "Informar a recepción y confirmar cobertura durante llegadas.",
+    "Informare ricevimento e confermare copertura degli arrivi.",
+    "إحاطة الاستقبال وتأكيد التغطية خلال موجة الوصول."
+  ],
+  [
+    "Approve the quotation and confirm the staffing requirement.",
+    "Approuver le devis et confirmer le besoin de personnel.",
+    "Aprobar presupuesto y confirmar necesidad de personal.",
+    "Approvare preventivo e confermare fabbisogno personale.",
+    "اعتماد العرض وتأكيد احتياج الموظفين."
+  ],
+  [
+    "Check training and assign a qualified supervisor before the shift.",
+    "Vérifier la formation et nommer un superviseur qualifié avant la prise de poste.",
+    "Verificar formación y asignar supervisor antes del turno.",
+    "Verificare formazione e assegnare supervisore prima del turno.",
+    "التحقق من التدريب وتعيين مشرف مؤهل قبل الوردية."
+  ],
+  [
+    "Confirm the approved coverage and monitor the guest waiting queue.",
+    "Confirmer la couverture approuvée et surveiller la file d’attente des clients.",
+    "Confirmar cobertura aprobada y supervisar espera de huéspedes.",
+    "Confermare copertura approvata e monitorare la coda ospiti.",
+    "تأكيد التغطية المعتمدة ومتابعة انتظار الضيوف."
+  ],
+  [
+    "Focus affected zone",
+    "Centrer la zone concernée",
+    "Centrar zona afectada",
+    "Centra area coinvolta",
+    "تركيز المنطقة المتأثرة"
+  ],
+  [
+    "Affected zone",
+    "Zone concernée",
+    "Zona afectada",
+    "Area coinvolta",
+    "المنطقة المتأثرة"
+  ],
+  [
+    "Refreshing workspace",
+    "Actualisation de l’espace",
+    "Actualizando espacio",
+    "Aggiornamento spazio",
+    "تحديث مساحة العمل"
+  ],
+  [
+    "Page update required",
+    "Mise à jour de la page nécessaire",
+    "Actualización de página necesaria",
+    "Aggiornamento pagina necessario",
+    "يلزم تحديث الصفحة"
+  ],
+  [
+    "Workspace unavailable",
+    "Espace indisponible",
+    "Espacio no disponible",
+    "Spazio non disponibile",
+    "مساحة العمل غير متاحة"
+  ],
+  [
+    "This workspace needs the latest application files.",
+    "Cet espace nécessite les derniers fichiers de l’application.",
+    "Este espacio necesita los archivos más recientes.",
+    "Questo spazio richiede i file più recenti.",
+    "تحتاج مساحة العمل إلى أحدث ملفات التطبيق."
+  ],
+  [
+    "The workspace could not be loaded. Try again or reload the page.",
+    "Le chargement a échoué. Réessayez ou rechargez la page.",
+    "No se pudo cargar. Reintente o recargue la página.",
+    "Caricamento non riuscito. Riprova o ricarica la pagina.",
+    "تعذر التحميل. أعد المحاولة أو حمّل الصفحة مجدداً."
+  ],
+  [
+    "Reload page",
+    "Recharger la page",
+    "Recargar página",
+    "Ricarica pagina",
+    "إعادة تحميل الصفحة"
+  ],
+  [
+    "Loading workspace",
+    "Chargement de l’espace",
+    "Cargando espacio",
+    "Caricamento spazio",
+    "تحميل مساحة العمل"
+  ],
+  [
+    "Hotel priorities",
+    "Priorités de l’hôtel",
+    "Prioridades del hotel",
+    "Priorità dell’hotel",
+    "أولويات الفندق"
+  ],
+  [
+    "Resolve a problem",
+    "Résoudre un problème",
+    "Resolver un problema",
+    "Risolvere un problema",
+    "حل مشكلة"
+  ],
+  ["Approvals", "Validations", "Aprobaciones", "Approvazioni", "الموافقات"],
+  ["Savings", "Économies", "Ahorros", "Risparmi", "التوفير"],
+  [
+    "Hotel in 3D",
+    "L’hôtel en 3D",
+    "El hotel en 3D",
+    "Hotel in 3D",
+    "الفندق ثلاثي الأبعاد"
+  ],
+  ["Your hotel", "Votre hôtel", "Su hotel", "Il tuo hotel", "فندقك"],
+  [
+    "All workspaces",
+    "Tous les espaces",
+    "Todos los espacios",
+    "Tutti gli spazi",
+    "جميع مساحات العمل"
+  ],
+  [
+    "Back to priorities",
+    "Retour aux priorités",
+    "Volver a prioridades",
+    "Torna alle priorità",
+    "العودة إلى الأولويات"
+  ],
+  [
+    "Understand what needs attention. Choose the next action.",
+    "Repérez les priorités. Choisissez la prochaine action.",
+    "Identifique las prioridades. Elija la próxima acción.",
+    "Individua le priorità. Scegli la prossima azione.",
+    "حدد الأولويات واختر الإجراء التالي."
+  ],
+  [
+    "Hotel at a glance",
+    "Votre hôtel en bref",
+    "Su hotel de un vistazo",
+    "Il tuo hotel in breve",
+    "فندقك في لمحة"
+  ],
+  [
+    "Problems to resolve",
+    "Problèmes à résoudre",
+    "Problemas por resolver",
+    "Problemi da risolvere",
+    "مشاكل تنتظر الحل"
+  ],
+  [
+    "Awaiting a decision",
+    "En attente d’une décision",
+    "Pendientes de decisión",
+    "In attesa di una decisione",
+    "بانتظار قرار"
+  ],
+  [
+    "Estimated net benefit",
+    "Gain net estimé",
+    "Beneficio neto estimado",
+    "Beneficio netto stimato",
+    "الفائدة الصافية المقدرة"
+  ],
+  [
+    "Decision by",
+    "À décider avant",
+    "Decidir antes de",
+    "Da decidere entro",
+    "اتخاذ القرار قبل"
+  ],
+  [
+    "View solution",
+    "Voir la solution",
+    "Ver solución",
+    "Vedi la soluzione",
+    "عرض الحل"
+  ],
+  [
+    "View all problems",
+    "Voir tous les problèmes",
+    "Ver todos los problemas",
+    "Vedi tutti i problemi",
+    "عرض جميع المشاكل"
+  ],
+  [
+    "Resolve this problem",
+    "Résoudre ce problème",
+    "Resolver este problema",
+    "Risolvi questo problema",
+    "حل هذه المشكلة"
+  ],
+  [
+    "Verified in the demo ledger",
+    "Vérifiées dans le registre de démonstration",
+    "Verificados en el registro demo",
+    "Verificati nel registro demo",
+    "تم التحقق منها في سجل العرض"
+  ],
+  [
+    "Recorded in the savings ledger",
+    "Enregistrées dans le suivi des économies",
+    "Registrados en el seguimiento de ahorros",
+    "Registrati nel registro dei risparmi",
+    "مسجلة في سجل التوفير"
+  ],
+  [
+    "Estimated, not yet verified",
+    "Estimées, pas encore vérifiées",
+    "Estimados, aún sin verificar",
+    "Stimati, non ancora verificati",
+    "تقديرية ولم يتم التحقق منها بعد"
+  ],
+  [
+    "A clear next step",
+    "Une prochaine action claire",
+    "Un próximo paso claro",
+    "Un prossimo passo chiaro",
+    "الخطوة التالية بوضوح"
+  ],
+  [
+    "What needs your attention?",
+    "Quelles sont vos priorités ?",
+    "¿Qué requiere su atención?",
+    "Cosa richiede la tua attenzione?",
+    "ما الذي يحتاج إلى اهتمامك؟"
+  ],
+  [
+    "Highest priority first",
+    "Par ordre de priorité",
+    "Por orden de prioridad",
+    "In ordine di priorità",
+    "حسب الأولوية"
+  ],
+  [
+    "Review approved decisions and track their execution.",
+    "Consultez les décisions validées et suivez leur exécution.",
+    "Revise las decisiones aprobadas y su ejecución.",
+    "Consulta le decisioni approvate e segui la loro esecuzione.",
+    "راجع القرارات المعتمدة وتابع تنفيذها."
+  ],
+  [
+    "View decisions",
+    "Voir les décisions",
+    "Ver decisiones",
+    "Vedi decisioni",
+    "عرض القرارات"
+  ],
+  [
+    "Demo estimates illustrate possible value. They are not realized hotel savings.",
+    "Les estimations de démonstration illustrent la valeur possible. Ce ne sont pas des économies réellement obtenues.",
+    "Las estimaciones demo ilustran el valor posible. No son ahorros realizados.",
+    "Le stime demo illustrano il valore possibile. Non sono risparmi realizzati.",
+    "توضح تقديرات العرض قيمة محتملة ولا تمثل وفورات فعلية للفندق."
+  ],
+  [
+    "Potential savings require approval and operational verification.",
+    "Les économies potentielles nécessitent une validation et une vérification sur le terrain.",
+    "Los ahorros potenciales requieren aprobación y verificación operativa.",
+    "I risparmi potenziali richiedono approvazione e verifica operativa.",
+    "يتطلب التوفير المحتمل موافقة وتحققًا تشغيليًا."
+  ],
+  [
+    "Financial details",
+    "Détails financiers",
+    "Detalles financieros",
+    "Dettagli finanziari",
+    "التفاصيل المالية"
+  ],
+  [
+    "Guided decision",
+    "Parcours guidé",
+    "Recorrido guiado",
+    "Percorso guidato",
+    "مسار موجه"
+  ],
+  [
+    "Understand the problem",
+    "Comprendre le problème",
+    "Entender el problema",
+    "Capire il problema",
+    "فهم المشكلة"
+  ],
+  [
+    "Compare solutions",
+    "Comparer les solutions",
+    "Comparar soluciones",
+    "Confrontare le soluzioni",
+    "مقارنة الحلول"
+  ],
+  [
+    "Plan the actions",
+    "Planifier les actions",
+    "Planificar las acciones",
+    "Pianificare le azioni",
+    "تخطيط الإجراءات"
+  ],
+  [
+    "Review the result",
+    "Voir le résultat",
+    "Ver el resultado",
+    "Vedere il risultato",
+    "مراجعة النتيجة"
+  ],
+  [
+    "Decision journey",
+    "Parcours de décision",
+    "Recorrido de decisión",
+    "Percorso decisionale",
+    "مسار القرار"
+  ],
+  ["Step", "Étape", "Paso", "Passaggio", "الخطوة"],
+  [
+    "What is happening?",
+    "Que se passe-t-il ?",
+    "¿Qué está pasando?",
+    "Cosa sta succedendo?",
+    "ماذا يحدث؟"
+  ],
+  [
+    "Why this problem was flagged",
+    "Pourquoi ce problème est signalé",
+    "Por qué se ha señalado este problema",
+    "Perché è stato segnalato questo problema",
+    "لماذا تم التنبيه إلى هذه المشكلة"
+  ],
+  [
+    "If no action is taken",
+    "Sans intervention",
+    "Sin intervención",
+    "Senza intervento",
+    "إذا لم يتم التدخل"
+  ],
+  [
+    "Compare the cost, benefit and service impact. Choose one solution.",
+    "Comparez le coût, le gain et l’effet sur le service. Choisissez une solution.",
+    "Compare el coste, el beneficio y el efecto en el servicio. Elija una solución.",
+    "Confronta costi, benefici ed effetti sul servizio. Scegli una soluzione.",
+    "قارن التكلفة والفائدة والتأثير على الخدمة ثم اختر حلًا."
+  ],
+  ["Recommended", "Recommandée", "Recomendada", "Consigliata", "موصى به"],
+  [
+    "The capacity gap remains unresolved.",
+    "Le manque de capacité n’est pas résolu.",
+    "La falta de capacidad no se resuelve.",
+    "La carenza di capacità resta irrisolta.",
+    "يبقى نقص القدرة التشغيلية دون حل."
+  ],
+  [
+    "Selected solution",
+    "Solution choisie",
+    "Solución elegida",
+    "Soluzione scelta",
+    "الحل المختار"
+  ],
+  [
+    "Human approval is required before execution.",
+    "Une validation humaine est nécessaire avant l’exécution.",
+    "Se requiere aprobación humana antes de ejecutar.",
+    "È necessaria un’approvazione umana prima dell’esecuzione.",
+    "تلزم موافقة بشرية قبل التنفيذ."
+  ],
+  [
+    "Choose a feasible solution before requesting approval.",
+    "Choisissez une solution réalisable avant de demander la validation.",
+    "Elija una solución viable antes de solicitar aprobación.",
+    "Scegli una soluzione fattibile prima di richiedere l’approvazione.",
+    "اختر حلًا قابلًا للتنفيذ قبل طلب الموافقة."
+  ],
+  [
+    "Projected outcome",
+    "Résultat attendu",
+    "Resultado previsto",
+    "Risultato previsto",
+    "النتيجة المتوقعة"
+  ],
+  ["Before", "Avant", "Antes", "Prima", "قبل"],
+  [
+    "After the action plan",
+    "Après le plan d’action",
+    "Después del plan de acción",
+    "Dopo il piano d’azione",
+    "بعد خطة العمل"
+  ],
+  [
+    "This is an estimate, not a completed action or verified saving.",
+    "Il s’agit d’une estimation. Aucune action n’a été exécutée et aucun gain n’a été vérifié.",
+    "Es una estimación. No se ha ejecutado ninguna acción ni verificado el ahorro.",
+    "È una stima. Nessuna azione è stata eseguita e nessun risparmio è stato verificato.",
+    "هذا تقدير ولم يتم تنفيذ أي إجراء أو التحقق من أي توفير."
+  ],
+  [
+    "Assumptions and service risks",
+    "Hypothèses et risques pour le service",
+    "Supuestos y riesgos del servicio",
+    "Ipotesi e rischi per il servizio",
+    "الافتراضات ومخاطر الخدمة"
+  ],
+  ["Back", "Retour", "Volver", "Indietro", "رجوع"],
+  [
+    "See the solutions",
+    "Voir les solutions",
+    "Ver las soluciones",
+    "Vedi le soluzioni",
+    "عرض الحلول"
+  ],
+  [
+    "View the action plan",
+    "Voir le plan d’action",
+    "Ver el plan de acción",
+    "Vedi il piano d’azione",
+    "عرض خطة العمل"
+  ],
+  [
+    "See the expected result",
+    "Voir le résultat attendu",
+    "Ver el resultado previsto",
+    "Vedi il risultato previsto",
+    "عرض النتيجة المتوقعة"
+  ],
+  [
+    "Choose another solution",
+    "Choisir une autre solution",
+    "Elegir otra solución",
+    "Scegli un’altra soluzione",
+    "اختر حلًا آخر"
+  ],
+  [
+    "Hide the 3D explanation",
+    "Masquer l’explication 3D",
+    "Ocultar la explicación 3D",
+    "Nascondi la spiegazione 3D",
+    "إخفاء الشرح ثلاثي الأبعاد"
+  ],
+  [
+    "Show the problem in 3D",
+    "Voir le problème en 3D",
+    "Ver el problema en 3D",
+    "Vedi il problema in 3D",
+    "عرض المشكلة بالأبعاد الثلاثة"
+  ],
+  [
+    "Optional visual explanation",
+    "Explication visuelle facultative",
+    "Explicación visual opcional",
+    "Spiegazione visiva facoltativa",
+    "شرح بصري اختياري"
+  ],
+  [
+    "From a problem to a clear action plan, one step at a time.",
+    "Du problème au plan d’action, une étape à la fois.",
+    "Del problema al plan de acción, paso a paso.",
+    "Dal problema al piano d’azione, un passo alla volta.",
+    "من المشكلة إلى خطة عمل واضحة خطوة بخطوة."
+  ],
+  [
+    "Review the action plan",
+    "Vérifier le plan d’action",
+    "Revisar el plan de acción",
+    "Verifica il piano d’azione",
+    "مراجعة خطة العمل"
+  ],
+  [
+    "Alternatives and decision details",
+    "Alternatives et détails de la décision",
+    "Alternativas y detalles de la decisión",
+    "Alternative e dettagli della decisione",
+    "البدائل وتفاصيل القرار"
+  ],
+  [
+    "History and comments",
+    "Historique et commentaires",
+    "Historial y comentarios",
+    "Cronologia e commenti",
+    "السجل والتعليقات"
+  ],
+  [
+    "Rooms needed",
+    "Chambres nécessaires",
+    "Habitaciones necesarias",
+    "Camere necessarie",
+    "الغرف المطلوبة"
+  ],
+  [
+    "Rooms ready",
+    "Chambres prêtes",
+    "Habitaciones listas",
+    "Camere pronte",
+    "الغرف الجاهزة"
+  ],
+  [
+    "Rooms missing",
+    "Chambres manquantes",
+    "Habitaciones que faltan",
+    "Camere mancanti",
+    "الغرف الناقصة"
+  ],
+  [
+    "Potential savings",
+    "Économies potentielles",
+    "Ahorros potenciales",
+    "Risparmi potenziali",
+    "التوفير المحتمل"
+  ]
+]
